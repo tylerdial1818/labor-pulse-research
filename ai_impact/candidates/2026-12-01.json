@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "collected": "2026-12-01",
+  "since": "2026-11-21",
+  "sources": [
+    {
+      "id": "arxiv",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "id": "openalex",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "id": "openalex-employment",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "id": "nber",
+      "ok": true,
+      "items": 25
+    },
+    {
+      "id": "brookings",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "epi",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "stanford-del",
+      "ok": false,
+      "error": "ParseError: syntax error: line 1, column 0"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs",
+      "url": "https://arxiv.org/abs/2611.34065",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Balaraman Ravindran, V. S. Srividhya, K. S. Venkatraghavan, Gokul S Krishnan",
+      "abstract": "Public debate on AI and Indian employment tends to compress a complicated phenomenon into a single binary: will AI take a given job, or not. This paper argues that the accurate picture is a taxonomy rather than a binary. AI rarely replaces a job wholesale; more often it automates a bundle of tasks within a job, and the size of that bundle varies with task structure, sector, regulatory setting, and, distinctively in India's case, the economics of AI access itself. We propose a four-level framework (task, job, occupation, labour-market outcome) and classify Indian job impact into two broad regimes: jobs where AI has automated most of the skill bundle and the human is reduced largely to validation, and jobs where the human remains the primary driver and AI functions as a productivity tool. Each regime splits further into policy-relevant sub-types. Drawing on Indian evidence from business process outsourcing, manufacturing, MSMEs, sanitation, financial services, law, and software engineering, we show that every job in our sample has had to be reimagined, through task-level augmentation, task reallocation, or a genuinely new role built around operating the machine, rather than simply eliminated or defended unchanged. We close with a distributional analysis of who bears the cost of this reimagining and a three-pronged policy recommendation: continue encouraging AI diffusion, invest in India-specific labour-market research, and pair adoption with structured worker-transition pathways.",
+      "score": 16,
+      "matched_terms": [
+        "ai",
+        "displacement",
+        "employment",
+        "job",
+        "jobs",
+        "occupation",
+        "productivity",
+        "worker"
+      ]
+    },
+    {
+      "title": "The Livelihood Security Lag: Why AI Productivity and Geoeconomic Fragmentation Can Deepen Insecurity Without Mass Unemployment",
+      "url": "https://doi.org/10.68050/jams.2026.975",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Kwan Hong Tan",
+      "abstract": "Purpose: Artificial intelligence (AI) can improve productivity while firms reorganise work and geoeconomic shocks alter demand and prices. Employment totals alone may conceal insecure transitions. Method: This integrative conceptual study critically synthesises experimental AI evidence, labour-market studies, social protection research, and geoeconomic analysis. It develops rival explanations and a prospective identification strategy rather than claiming new empirical effects. Findings: The livelihood security lag (LSL) describes the conditional interval between consequential disruption and usable protection or sustained livelihood recovery. The framework distinguishes protection lag, recovery lag, and cumulative unprotected shortfall, and relates five interacting adjustment clocks to six refutable propositions. Crucially, the primary tests use independently measured arrears, consumption interruptions, and sustained job quality over identical follow-up windows, avoiding predictions true merely by construction. A proposed staggered administrative rollout design distinguishes the effect of early-access policy from any unverified effect of timing alone. Originality: LSL integrates established insights about liquidity, displacement, and insecurity with effective protection timing during AI-related organisational change and geoeconomic disturbance. Implications: Governments and firms should monitor access to adequate support and sustained recovery alongside employment and productivity. The proposed relationships remain hypotheses for future testing.",
+      "score": 16,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "displacement",
+        "employment",
+        "job",
+        "productivity",
+        "unemployment"
+      ]
+    },
+    {
+      "title": "Impact Of Artificial Intelligence on Employment Opportunities",
+      "url": "https://doi.org/10.64643/ijirt211727",
+      "source": "openalex",
+      "published": "2026-12-05",
+      "authors": "Siddhi Handore, Sakshi Shirole, Radhika Shelar, Pavan Malani",
+      "abstract": "Artificial intelligence (AI) is changing how organisations hire people, divide up tasks and design jobs. Public debate, however, often treats the possibility that AI could affect a job as proof that the job will be lost. This paper brings together secondary evidence from the International Monetary Fund, the International Labour Organization, the World Economic Forum, the OECD, the Stanford Digital Economy Lab and the Government of India to ask what AI is actually doing to employment opportunities. Estimates suggest that between a quarter and two fifths of global employment is exposed to AI, but the record of what has really happened is more modest. Over 2012-2019, an OECD study shows employment growth has been very similar in occupations with high and lower AI exposure, though some recent data showing US young workers are losing in terms of employment in occupations with higher exposure is a bit more mixed. While many more jobs are expected to be created than lost, companies are expecting a big need to train existing employees on AI tools. The paper concludes that AI is changing tasks and skills far more than it is wiping out work, and that who gains will depend on education, reskilling and policies that protect people entering the labour market.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "ai exposure",
+        "artificial intelligence",
+        "employment",
+        "job",
+        "jobs",
+        "labour market",
+        "occupations",
+        "workers"
+      ]
+    },
+    {
+      "title": "IMPACT OF ARTIFICIAL INTELLIGENCE ON EMPLOYEE PRODUCTIVITY AND PERFORMANCE",
+      "url": "https://doi.org/10.33774/coe-2026-sx78h",
+      "source": "openalex",
+      "published": "2026-11-29",
+      "authors": "Prashant Sharma",
+      "abstract": "This postgraduate-level research paper systematically investigates the impact of Artificial Intelligence (AI) systems and Generative AI tools on employee productivity and workplace performance. Using a desk-based secondary research methodology, the study synthesizes empirical, quantitative, and qualitative data from ten contemporary peer-reviewed research papers published between 2020 and 2026. The findings demonstrate that AI integration significantly enhances employee productivity, decision velocity, and job performance across diverse commercial sectors, including information technology, banking and financial services, healthcare, manufacturing, logistics, and business process outsourcing (BPO). Specifically, cross-sector quantitative modeling reveals that high AI usage intensity raises employee productivity scores from 2.86 to 4.32 (on a 5.0 scale) and job performance ratings from 3.01 to 4.48, accounting for 63% of the variance in employee job performance (R² ≈ 0.63). Controlled micro-level task experiments confirm a 40% reduction in completion time for professional writing activities, an 18% improvement in output quality, and a 15% increase in customer support issue resolution per hour. However, structural equation modeling (PLS-SEM) establishes that technology implementation alone does not guarantee performance gains; instead, technological systems require employee digital skills (β = 0.363), Human Resource (HR) readiness, and proactive job crafting (β_indirect = 0.577) as critical behavioral mediators. The paper also examines key workplace challenges, including technostressors (work overload, job insecurity fears, data privacy leaks, and technological complexity) and algorithmic bias. It culminates in eight strategic managerial recommendations and a human-in-the-loop decision framework intended to guide executives toward sustainable human-AI collaboration.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "generative ai",
+        "job",
+        "productivity"
+      ]
+    },
+    {
+      "title": "The Human-AI Substitution Principle: When will you be replaced by AI in your organization?",
+      "url": "https://doi.org/10.66977/xsci.2611.005o",
+      "source": "openalex",
+      "published": "2026-11-28",
+      "authors": "Bonny Banerjee, Shreya Singh, Simanti Bandyopadhyay",
+      "abstract": "Artificial Intelligence (AI) is rapidly transforming organizations, raising a fundamental organizational and economic question: when should a task be assigned to an AI agent rather than a human employee? We present an analytical model for studying Human--AI Task Allocation (HAT) in hierarchical organizations. A central feature of the HAT model is that it formally encodes the economic asymmetry between human skill acquisition and AI capability scaling. The HAT model allows us to derive how risk-adjusted costs, skills, organizational depth, deployment scale, strategic adaptation, and risk jointly determine when, where, why, and under what structural conditions human--AI replacement occurs. A key result is the Human--AI Substitution Principle, which gives an exact pairwise condition, in terms of risk-adjusted effective costs, under which transferring task allocation from a human agent to an AI agent strictly reduces risk-adjusted cost. The maintained human--AI cost asymmetry then determines how this condition varies with skill, capability, deployment scale, and hierarchical position. Building on this result, we show that, under stated conditions, AI adoption can produce abrupt shifts in the cost-minimizing task allocation, hybrid human--AI organizations (including, across heterogeneous tasks, cases where heterogeneity in risk-adjusted costs sustains both human and AI roles without a minimum-human-fraction constraint), and flatter managerial hierarchies with wider spans of control. The HAT model identifies structural conditions under which middle-management roles exhibit elevated vulnerability to automation, and shows that the vulnerability of highly skilled workers depends on a skill threshold shaped by organizational depth, baseline costs, and risk differentials. More broadly, the paper connects automation economics, organizational design, AI governance, and workforce planning in a tractable framework for studying AI-driven task allocation within organizations.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "artificial intelligence",
+        "workers",
+        "workforce"
+      ]
+    },
+    {
+      "title": "Task Verifiability and the Labor Market Impact of Artificial Intelligence",
+      "url": "https://doi.org/10.31235/osf.io/3jwvu_v1",
+      "source": "openalex",
+      "published": "2026-11-28",
+      "authors": "Yu Zhang",
+      "abstract": "Generative artificial intelligence has sharply compressed the cost of producing text, code, and analytical drafts. Yet prevailing measures of technological exposure examine which work tasks models can reach, neglecting how output verification and institutional accountability constrain workplace automation. We argue that the boundary of AI substitution is governed by task verifiability: the ease with which output quality can be evaluated and audited in production. Low-cost verification supplies reliable reward signals for rapid model iteration on the supply side and allows organizations to delegate autonomous execution within clear liability boundaries on the demand side. Using task statements across the U.S. O*NET database, we construct a five-dimensional Task Verifiability Index (TVI) and combine it with tool-augmented LLM exposure and national employment and wage records. Across occupations, task verifiability correlates negatively with technological exposure: roughly four-fifths of exposed annual wages reside in low-verifiability occupations where AI predominantly complements human judgment. Within the same occupation, however, higher task verifiability substantially raises the probability that an exposed task undergoes substantive automation. Unbundling highly verifiable execution tasks from broader professional roles accounts for the coexistence of entry-level hiring contractions and persistent returns to senior expertise.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "entry-level",
+        "hiring",
+        "labor market",
+        "llm",
+        "occupation",
+        "occupations",
+        "wage",
+        "wages"
+      ]
+    },
+    {
+      "title": "Uneven Generative AI Exposure and Skill Premiums in New Job Opportunities: Early Evidence from Beijing",
+      "url": "https://doi.org/10.21203/rs.3.rs-11606065/v1",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Xiliu He, Haoxiang Zhao, Mingyi Ma, Edward Wenchuan Lai, Kôei Enomoto, Anni Hu",
+      "abstract": "Generative artificial intelligence (GenAI) is the first automation wave to reach high-cognitive tasks at scale, yet its effects on intra-urban labor markets remain unknown. Using 5.7 million job postings from Beijing, we build a neighborhood-level GenAI exposure index via five large language models and examine its spatial, structural, and causal mechanisms. GenAI exposure concentrates in core districts: the ChatGPT shock did not disperse high-skill job opportunities but unfolded within, and transmitted through, Beijing’s existing core–periphery hierarchy. High-exposure neighborhoods attracted a rising share of high-skilled workers while advertised wages stagnated—a “high-skill trap” driven by task de-skilling and labor-market crowding. Difference-in-differences estimates support a causal interpretation: each 0.1-point higher neighborhood GenAI exposure corresponds to an additional 10.9% decline in advertised wages after the shock. These findings extend skill-biased technological change into the GenAI era and inform inclusive AI governance in global technology hubs.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "chatgpt",
+        "genai",
+        "generative ai",
+        "job",
+        "labor markets",
+        "large language models",
+        "wages",
+        "workers"
+      ]
+    },
+    {
+      "title": "Changing Nature of Work in the Age of AI - Measuring Occupational Exposure and Workforce Implications",
+      "url": "https://doi.org/10.5281/zenodo.24526558",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Ajin S  L, Chethana M  S, Poornima M",
+      "abstract": "The rapid advancement of Artificial Intelligence (AI), particularly generative AI and large language models, is transforming the nature of professional work and raising important questions about the future of employment across the Information Technology (IT) industry. This study investigates the relationship between AI exposure, occupational characteristics, skill requirements and labour-market outcomes, with particular emphasis on IT occupations. The research integrates multiple datasets, including AI occupation exposure estimates, AI task exposure measures, Occupational Information Network (O*NET) occupational and skills data, and employment and wage statistics from the United States Bureau of Labor Statistics (BLS). A structured data engineering architecture is implemented using Microsoft Fabric and its Medallion architecture, comprising Bronze, Silver and Gold layers. The framework supports data ingestion, standardisation, data quality assessment, occupational matching, feature integration and the development of consolidated analytical datasets. Exploratory statistical analysis, correlation analysis and machine learning regression techniques are applied to investigate occupational AI exposure patterns and the relationships between occupational characteristics and AI exposure. Model evaluation metrics and permutation-based feature importance are also used to assess predictive performance and examine the contribution of occupational characteristics. The study focuses on three research dimensions: AI exposure across IT occupations and their constituent tasks; relationships between occupational skills, technology characteristics and AI exposure; and associations between occupational AI exposure and labour-market indicators such as employment and wages. By distinguishing task-level technological exposure from actual occupational displacement, this research provides a data-driven perspective on how AI capabilities may reshape occupational tasks, professional responsibilities and skill requirements.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "ai exposure",
+        "artificial intelligence",
+        "displacement",
+        "employment",
+        "generative ai",
+        "large language models",
+        "occupation",
+        "occupations",
+        "wage",
+        "wages",
+        "workforce"
+      ]
+    },
+    {
+      "title": "AI, Bias, and Inclusion: A Two-Phase Mixed-Methods Study of Gender Bias, Awareness, and Trust in Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2611.32869v1",
+      "source": "arxiv",
+      "published": "2026-11-24",
+      "authors": "MD Junayed Talukdar, Khosro Salmani",
+      "abstract": "Artificial Intelligence (AI) systems are widespread across fields such as healthcare, finance, employment, and criminal justice, with a substantial impact on the lives of individuals and society. However, it has been established that AI systems perpetuate existing social inequalities, particularly through biases that are not easily discernible. Such biases are embedded in the technical and social structures of artificial intelligence systems, making them difficult to detect. These biases challenge the concept of Equity, Diversity, and Inclusion (EDI), which recognizes diversity as the acknowledgment of individual differences, equity as fairness and equal access, and inclusion as the value placed on all participants. This study argues that fairness in artificial intelligence systems cannot be achieved by focusing solely on their technical aspects, necessitating a holistic approach. This study employs a two-phase mixed-methods design. Phase 1 applies computational content analysis to 360 occupational narratives generated by ChatGPT across four countries (Canada, Germany, India, and Bangladesh) using gender-neutral prompts to examine whether professions are predominantly associated with one gender and whether these patterns remain consistent across regions. Phase 2 examines the extent to which students recognize potential bias in AI, their trust in AI for consequential decision-making, and how these perceptions relate to themes in EDI and AI ethics scholarship. By combining output-level bias analysis with user perception data, this study identifies the empirical foundations necessary for future EDI-AI co-design frameworks, outlining the sociotechnical dimensions that such frameworks must address to be effective.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "chatgpt",
+        "employment"
+      ]
+    },
+    {
+      "title": "Curriculum–Market Alignment of Digital Translator Competencies in Saudi AVT and Localization: Challenges and Opportunities in the AI Era",
+      "url": "https://doi.org/10.33948/jrlt-ksu-6-s-8",
+      "source": "openalex",
+      "published": "2026-12-01",
+      "authors": "Mohammad Mahyoob",
+      "abstract": "The digital transformation and AI-driven workflows prompted by Saudi Vision 2030 are rapidly changing the skill requirements for audiovisual translation (AVT) and localization jobs in Saudi Arabia. However, a significant gap remains between university translator training and market demand for specialized competencies. This study aims to assess the alignment between Saudi university curricula and current labor market requirements in audiovisual translation and localization, identifying key competencies and existing gaps. The study employed a convergent mixed-methods design, combining content analysis of 200 job advertisements, curriculum audits across nine Saudi universities, and semi-structured interviews with 30 stakeholders. The findings reveal a persistent structural imbalance: traditional competencies account for an average of 74.0% of university curricular content, despite representing only 12–18% of market demand, whereas digital competencies constitute just 26.0% of curricular content, despite accounting for 63–81% of job market requirements. A four-tier institutional typology indicates that a higher proportion of digital content is consistently associated with stronger market alignment. Notably, seven emerging AI-related competencies, including prompt engineering, AI-assisted dubbing, advanced gaming localization, Saudi dialect production, and AI quality assessment, are entirely absent across all institutions assessed. Based on these findings, the study proposes the Saudi Digital Translator Competency Framework (SDTCF), an evidence-based model integrating technical, linguistic, cultural, professional, and AI-related competencies. The framework provides practical pathways for curriculum reform, professional certification, and workforce development in support of Saudi Vision 2030.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "job",
+        "jobs",
+        "labor market",
+        "workforce"
+      ]
+    },
+    {
+      "title": "Not My Truce: Personality Differences in AI-Mediated Workplace Negotiation",
+      "url": "https://doi.org/10.1145/3872258",
+      "source": "openalex-employment",
+      "published": "2026-11-27",
+      "authors": "Veda Duddu, Jash Rajesh Parekh, Andy Mao, Hanyi Min, Ziang Xiao, Vedant Das Swain",
+      "abstract": "AI-driven conversational coaching is increasingly used to support workplace negotiation, yet prior work largely evaluates effectiveness on average across users. We explore how individual differences, particularly personality traits, relate to perceptions of and outcomes from coaching. We conducted a between-subjects experiment (N=267) comparing theory-driven AI (Trucey), general-purpose AI (Control-AI), and a traditional negotiation resource (Control-NoAI). Participants were clustered into three exploratory personality profiles, partially mapped to the ARC typology of undercontrolled, resilient, and overcontrolled profiles. Profiles differed more clearly in how they perceived the same tools than in self-reported outcomes. Resilient-like workers reported higher overall empowerment with the handbook, overcontrolled-like workers showed the largest self-efficacy gain with theory-driven AI, and undercontrolled-like workers rated the tools lowest and showed no detected condition differences. These patterns motivate testing personality profiles as a candidate boundary condition for AI coaching, and profile-specific designs as an alternative to a single design. The study offers exploratory evidence that profiles perceive the same tools differently and outlines candidate designs for adaptive AI coaching systems, to be tested in future work.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "workers"
+      ]
+    },
+    {
+      "title": "Skill Substitution or Technological Empowerment? The Impact of Artificial Intelligence on Labor Force Participation Rates Among Older Adults",
+      "url": "https://doi.org/10.54097/ijfi.144",
+      "source": "openalex-employment",
+      "published": "2026-11-27",
+      "authors": "Yuting Hu, Zhi Zhang, Tianhao Gao, Yutong Kong, Wanqing Chen",
+      "abstract": "Against the backdrop of an aging population, developing the human resources of older adults and harnessing the demographic dividend of the aging population are key components of implementing an active aging strategy. Rapid advancements in artificial intelligence (AI) technology are reshaping the labor market, leading to structural shifts in job skill requirements and exerting a dual impact on older adults’labor force participation: skill substitution and technological empowerment. Based on skill-matching theory, this paper constructs a “substitution—empowerment”analytical framework. Using microdata from the China Longitudinal Study of Aging (CLASS) and macro indicators of urban artificial intelligence, it conducts an empirical analysis focusing on older adults aged 60-75. The study indicates that artificial intelligence does not have a unidirectional impact on older adults’labor force participation; rather, substitution and empowerment effects coexist. rural older adults with low human capital and advanced age are more susceptible to the skill-substitution shock, while younger urban older adults with a certain level of education are better positioned to reap the benefits of technological empowerment. Based on these findings, the study proposes policy recommendations in areas such as stratified skills training, the development of age-friendly job positions by enterprises, safety-net policies for vulnerable groups, and the guidance of social attitudes. These recommendations provide practical guidance for refining employment support policies for older adults and unlocking the value of the older workforce in the era of artificial intelligence.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "job",
+        "labor market",
+        "workforce"
+      ]
+    },
+    {
+      "title": "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk",
+      "url": "https://arxiv.org/abs/2611.34099v1",
+      "source": "arxiv",
+      "published": "2026-11-25",
+      "authors": "Vincent Rost, Fabian Stephany",
+      "abstract": "How does task complexity shape firms' willingness to substitute entry-level labour with artificial intelligence (AI) tools? We study this question using a pre-registered survey experiment with managers from 1,435 German firms in the information economy and manufacturing industry. Managers are randomly assigned to consider a long lasting need for additional capacity involving either well-structured and standardised tasks, or more complex tasks that require professional judgement, contextual knowledge and independent problem-solving. Relative to standardised tasks, complex tasks reduce willingness to use AI rather than hire an entry-level employee by 0.54 points on a five-point scale and increase the importance attached to human oversight by 0.15 points. Further, pre-treatment responses indicate that managers expect the availability of AI applications to reduce hiring of both entry-level employees and experienced workers, but significantly more strongly for entry-level workers.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "entry-level",
+        "hiring",
+        "workers"
+      ]
+    },
+    {
+      "title": "The AI Livelihood Squeeze: How Automation, Cost-of-Living Pressure and Tech Conflict Can Undermine Household Security",
+      "url": "https://doi.org/10.68050/jams.2026.974",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Kwan Hong Tan",
+      "abstract": "Artificial intelligence (AI) can increase output per task without improving the economic security of households. This conceptual study develops the AI Livelihood Squeeze (AILS), a conditional mechanism in which verified AI-mediated changes to earnings, service access or administrative decision-making generate material household disruption when pre-existing protective resources are insufficient. Independent price, credit and geopolitical shocks may intensify such disruption but are not necessary for AILS to occur. A structured integrative synthesis combines labour economics, financial-fragility research, administrative-burden scholarship, infrastructure political economy and AI governance. The paper differentiates initiating events, causal mechanisms, pre-event moderators and observable outcomes, including arrears, essential-consumption interruptions, delayed access to income or benefits and recovery duration. Six falsifiable propositions specify productivity-to-income pass-through, adjustment-duration mismatch, externalised verification costs, AI-specific infrastructure dependence, ex ante buffer interactions and post-error remedy effectiveness. Two conceptual figures and three operational tables support empirical designs capable of distinguishing AILS from ordinary income volatility, conventional financial fragility and broader inflation shocks. The contribution is a household-level theory of how the timing, allocation and reversibility of AI-related disruption matter, not a claim that AI inevitably destroys jobs or produces inflation. No primary data or estimated causal effects are presented.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "earnings",
+        "jobs",
+        "productivity"
+      ]
+    },
+    {
+      "title": "The AI Security Paradox: Technological Sovereignty, Job Insecurity, and Household Resilience in the Global AI Race",
+      "url": "https://doi.org/10.68050/jams.2026.973",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Kwan Hong Tan",
+      "abstract": "The global race for artificial intelligence (AI) capability treats national technological strength as a security objective, but gains in capability do not guarantee secure livelihoods. This conceptual study explains when strategic advancement coexists with worsening household economic security. Through a purposive interdisciplinary synthesis of labour economics, political economy, organisational governance, household finance and algorithmic accountability, the paper proposes a double-conversion bottleneck. Along its principal productivity pathway, capability must become verified productive diffusion (Gate 1), and diffusion must yield broadly transmitted household benefits (Gate 2). Effective technological sovereignty moderates productive diffusion and resilience to external disruption, while AI-linked infrastructure costs and consequential automated decisions can affect households through complementary direct pathways. The framework separates inputs, processes, moderators and outcomes; develops five pathways and six falsifiable propositions; and specifies a three-panel Livelihood Security Stress Test. A two-stage empirical agenda distinguishes the impact of strategic investments on diffusion from the impact of diffusion and benefit-setting processes on household outcomes. It also specifies feasible and ideal longitudinal designs, relevant confounders and conditions for refutation. No original causal effects are estimated. The framework offers a conditional explanation of why technological strength can coincide with insecure jobs, income volatility or strained essential consumption, while recognising circumstances in which AI yields shared prosperity.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "job",
+        "jobs",
+        "productivity"
+      ]
+    },
+    {
+      "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor",
+      "url": "https://www.nber.org/papers/w36083#fromrss",
+      "source": "nber",
+      "published": null,
+      "authors": "",
+      "abstract": "Why haven't advances in AI accelerated aggregate productivity growth? Could an apparently stable balanced-growth regime conceal an impending phase transition that would trigger the Third Great Transition in human history, following the Neolithic and Industrial Revolutions? This research advances the hypothesis that the AI Revolution will unleash a phase transition in which the prevailing balanced-growth regime and its gravitational pull will vanish, while a radically faster growth trajectory will emerge as a new attractor, bringing about a profound metamorphosis of the growth process. It advances a dynamic theory of the AI Revolution in which a deceptively stable balanced-growth regime endogenously generates the conditions for its own demise. As diminishing returns to AI advances relative to the technological frontier align the growth rates of technological knowledge and AI capability, aggregate productivity growth may remain stable. Yet absolute AI capability advances relentlessly toward the cognitive threshold that unleashes autonomous AI-driven innovation, fundamentally transforming the engine of innovation. Recursive AI improvement propels the economy toward either a substantially higher balanced-growth path or a regime of perpetually accelerating growth. Beneath the deceptive calm of stable productivity growth lies the inexorable buildup of transformative forces, destined to unleash an unprecedented transformation of the human condition.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "productivity"
+      ]
+    },
+    {
+      "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN TRANSFORMING HIGHER EDUCATION AND MODERN SOCIETY: OPPORTUNITIES, CHALLENGES, AND FUTURE PERSPECTIVES",
+      "url": "https://doi.org/10.5281/zenodo.24621481",
+      "source": "openalex",
+      "published": "2026-11-28",
+      "authors": "Umida Umarzaqova, N.A. Karimova",
+      "abstract": "Artificial Intelligence (AI) has emerged as one of the most transformative technologies of the twenty-first century, fundamentally reshaping how societies function, economies grow, and educational institutions operate. This article provides a comprehensive analysis of the integration of AI technologies into higher education and key socio-economic sectors. Through a qualitative review of recent academic literature and global case studies, the study examines how intelligent tutoring systems, adaptive learning platforms, and generative AI tools enhance personalized education and administrative efficiency. Furthermore, the research investigates the broader impact of AI on healthcare, industry, and the labor market. Alongside these advancements, the paper critically evaluates pressing ethical and practical challenges, including algorithmic bias, data privacy concerns, academic integrity, and workforce displacement. The findings suggest that while AI offers unprecedented opportunities for innovation and accessibility, its sustainable implementation requires robust regulatory frameworks, ethical guidelines, and continuous digital literacy training for both educators and students.",
+      "score": 11,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "displacement",
+        "generative ai",
+        "labor market",
+        "workforce"
+      ]
+    },
+    {
+      "title": "Before a Human Reads the Name: How Identity Cues on Matched Résumés Shape LLM Hiring Decisions",
+      "url": "https://arxiv.org/abs/2611.38336v1",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "authors": "Maimouna Eulali Keita, Abdulaziz Alhamadani, Sami El Yaagoubi, Shailik Sarkar, Lulwah AlKulaib, Jianfeng He, William Mizer, Samuel Gerken, Lucas Batista, Jatin Chintalapudi",
+      "abstract": "Hiring decisions determine a candidate's opportunities and pay, but they can change when a résumé reveals gender, race or background, even with identical qualifications. Studies of large language models (LLMs) in hiring often vary a narrower set of identity cues, examine one hiring output or fix the evaluator role, and report differing patterns of advantage. We simulate a human-resources (HR) workflow from résumé to recommendation: 2,484 anonymized résumés are each completed into twelve versions (two genders by six groups) with identical work history, education and skills, so that only constructed demographic-associated presentation cues differ (name and honorific, pronouns, an affiliation and language clause, and gender-coded descriptors). Five LLMs read every version as a regular recruiter or a senior HR expert, estimate a salary, recommend jobs and write a rationale. Under the entire-profile instruction, the male version has the higher mean estimated salary in all ten model-persona panels, by 0.98% to 2.82% of the female mean, and in every race within them; the gap survives 48 specifications. With identical descriptors in both versions (300 résumés), the male-associated identity header (name, honorific and pronouns) raises the estimate in three of four models for the regular recruiter and in one of four for the senior HR expert, and male-coded rather than female-coded descriptors raise it in all eight model-persona cases; where the identity-header effect is statistically detectable, it accounts for roughly a third to three fifths of the gap. Rationales give female versions more Warmth and fewer Agency adjectives; these differences largely follow the injected descriptors, while identity-header effects on these measures are rarely significant. Both personas show the gap; race differences are less consistent across models than the gender gap.",
+      "score": 11,
+      "matched_terms": [
+        "hiring",
+        "jobs",
+        "large language models",
+        "llm",
+        "llms"
+      ]
+    },
+    {
+      "title": "AI-Assisted Programming and Labor Demand",
+      "url": "https://arxiv.org/abs/2611.31083v1",
+      "source": "arxiv",
+      "published": "2026-11-23",
+      "authors": "Lindsey Raymond, Eleanor Wiske Dillon",
+      "abstract": "Generative AI has demonstrated human-level performance on technical work tasks, yet evidence on how these task-level capabilities are changing labor demand remains scarce. We study the firm-level adoption of GitHub Copilot, an AI coding assistant, across 5,414 multinational firms accounting for 38% of the U.S. programming workforce. To identify causal effects, we exploit a natural experiment generated by firms' predetermined software procurement cycles. Early AI-adopting firms hired more workers before the launch of GitHub Copilot and had larger, more technical, and older workforces. After one year, GitHub Copilot adoption reduces quarterly technical hiring by 29% among review-induced adopters, with no effect on separations, overall technical headcount, or vacancy duration. The hiring slowdown is concentrated in the subset of junior technical roles that involve the highest share of coding work. Overall, AI coding assistance causes firms to shift demand towards more experienced workers and roles that pair some coding with broader design responsibilities.",
+      "score": 11,
+      "matched_terms": [
+        "ai",
+        "generative ai",
+        "hiring",
+        "workers",
+        "workforce"
+      ]
+    },
+    {
+      "title": "Artificial Intelligence and Students’ Work Readiness: A Bibliometric Analysis and Systematic Literature Review",
+      "url": "https://doi.org/10.47747/snfmi.v4i1.3949",
+      "source": "openalex",
+      "published": "2026-11-29",
+      "authors": "Madziatul Churiyah",
+      "abstract": "Artificial intelligence (AI) is changing how students learn and what employers expect, yet research linking AI to students' work readiness remains unconsolidated. This study combines a bibliometric analysis with a systematic literature review of Scopus-indexed documents exported on 1 October 2026. Of the 107 documents identified, 66 met the eligibility criteria and were analyzed bibliometrically, and 52 primary empirical studies were synthesized from their titles, abstracts, and keywords. The field is recent and dispersed: 97.0% of documents date from 2023 onwards, and no author contributes more than one. The literature centers on employability rather than work readiness, which appears in the title or keywords of only 2 of 32 documents. Studies position AI as a competency (20), a tool for learning and career preparation (16), a labor-market change students appraise (11), and a method for predicting graduate employment (5). AI literacy is positively associated with perceived employability in most studies, often through self-efficacy or career adaptability, whereas perceived AI threat shows mixed relations with career outcomes. Twenty-nine studies are surveys without repeated measurement and five use employment records; the evidence therefore supports associations, not causal claims. The review proposes an agenda for clarifying constructs, using longitudinal measurement, and conducting controlled evaluations.",
+      "score": 10,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment"
+      ]
+    },
+    {
+      "title": "The Impact of Artificial Intelligence on Income Distribution and Economic Inequality: A Systematic Literature Review",
+      "url": "https://doi.org/10.6007/ijarems/v15-i4/28913",
+      "source": "openalex",
+      "published": "2026-11-28",
+      "authors": "Hasnikthe Bin Hasyim, Muhammad Syafiq Mohd Salleh",
+      "abstract": "Artificial intelligence has emerged as a transformative technology with far-reaching implications for economic development, labor markets, and social structures. Growing concerns regarding income distribution and economic inequality have intensified scholarly interest in understanding the distributional consequences of technological advancement. This study aims to systematically review existing literature on the relationship between artificial intelligence, income distribution, and economic inequality. A systematic literature review approach was employed to identify, screen, and synthesize relevant studies across economics, sociology, development studies, finance, and public policy. The findings reveal that artificial intelligence influences economic inequality through multiple pathways, including labor market transformation, employment polarization, wealth concentration, financial inclusion, digital access, and social mobility. Evidence indicates that technological advancement can both reduce and exacerbate inequality, depending on institutional conditions, policy frameworks, technological readiness, and access to resources. The review also identifies governance, digital inclusion, and human capital development as critical factors shaping the distribution of AI-generated benefits. Existing studies remain fragmented across disciplinary boundaries, resulting in limited understanding of how different inequality mechanisms interact within technology-driven economies. The study provides an integrated synthesis of current evidence and offers a foundation for future research and policy efforts aimed at promoting more inclusive and equitable socioeconomic outcomes in the era of artificial intelligence.",
+      "score": 10,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "labor market",
+        "labor markets"
+      ]
+    },
+    {
+      "title": "AI for economics and the economics of AI",
+      "url": "https://doi.org/10.1007/s44265-026-00096-7",
+      "source": "openalex-employment",
+      "published": "2026-11-27",
+      "authors": "Zhigang Feng",
+      "abstract": "Artificial intelligence is both a toolkit for economic research, in measurement, prediction, identification, and computation, and an economic force acting on production, work, and growth. This survey connects the two roles through intelligence as a produced factor: cognitive services an algorithm makes from data and compute, traded separately from human labor. We review the toolkit and the evidence on labor markets, market power, and governance, then follow the production chain. The data must be recorded and can be reused to train the next model; the algorithm predicts reliably only where the process behind the record is stationary and ergodic. Deployment is wide but uneven across occupations and tasks, and cheap generation outruns verification under goals no instruction fully specifies. These properties compound: errors made where the record is silent can pass unverified, re-enter training, and become harder to anticipate when the factor acts as an agent. The Middle-Intelligence Trap is the hypothesis that this feedback persists while expertise and corrective investment lag. Descriptive evidence from 253 U.S. occupations links AI usage concentrated on core tasks to lower employment growth; the association is conditional and absent from payroll data. A stylized model identifies a verification externality when corrections reach later training.",
+      "score": 10,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "labor markets",
+        "occupations"
+      ]
+    },
+    {
+      "title": "Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities",
+      "url": "https://arxiv.org/abs/2611.34094v1",
+      "source": "arxiv",
+      "published": "2026-11-25",
+      "authors": "Marco Ho, Michael Pin-Chuan Lin, Rishva Riteshkumar Amin, Daniel Chang, Jeeho Ryoo",
+      "abstract": "Generative artificial intelligence (GenAI) tools now write, explain, and debug code, which changes how computing students learn and how their work is assessed. Instructors, however, act within institutional guidance written largely with essays in mind. We report a document analysis of the public, institution-level GenAI guidance of the 13 members of Polytechnics Canada and the 15 members of the U15 Group of Canadian Research Universities, retrieved in October 2026. Using a 27-item codebook spanning governance, integrity and assessment, data and legal issues, values, AI literacy, and a computing lens, we find that both sectors leave course-level decisions to instructors, although polytechnics more often prohibit use unless the instructor permits it (8 of 13 vs. 4 of 14), and converge on disclosure, links to academic integrity policy, and, in most institutions, the expectation that programs adapt rules to their discipline. Polytechnics frame GenAI as workforce preparation substantively far more often (7 of 13 vs. 0 of 14), whereas universities more often address assessment redesign. Twelve of 27 institutions with retrievable guidance mention code, but almost always as one output type among many; none names an AI coding assistant or provides substantive code-specific guidance on attribution, assessment, or licensing. Institution-level guidance is thus not silent on code but leaves programming-specific questions largely to programs and instructors. We propose five elements of discipline-level guidance for computing and release our codebook and coded dataset.",
+      "score": 9,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "genai",
+        "generative ai",
+        "workforce"
+      ]
+    },
+    {
+      "title": "Wage effects of AI data-centre construction in US counties without prior digital-infrastructure activity: an out-of-sample test with 2025 QCEW data",
+      "url": "https://doi.org/10.5281/zenodo.24624502",
+      "source": "openalex-employment",
+      "published": "2026-11-28",
+      "authors": "Nilton Gomes Furtado, Daniel Ferreira Polónia, Georgette Andraz, Julia Vasconcelos Furtado",
+      "abstract": "The analyses that motivated this registration used county-level annual data from the US Bureau of Labor Statistics Quarterly Census of Employment and Wages (QCEW) for 2010 to 2024. No QCEW data for 2025 have been downloaded, opened or inspected by the authors or by the AI tools assisting them. On 28 November 2026 the project folder contained QCEW files for the years 2010 to 2024 only (15 years, no file for 2025). The confirmatory script refuses to run without the 2025 files, which was verified on the same date. The authors are aware of no published county-level analysis of 2025 QCEW wages for the counties concerned.",
+      "score": 8,
+      "matched_terms": [
+        "ai",
+        "employment",
+        "wage",
+        "wages"
+      ]
+    },
+    {
+      "title": "Predictive Analytics in Recruitment and Selection: A Conceptual Study of Improving Hiring Decisions in Organizations",
+      "url": "https://doi.org/10.33774/coe-2026-r83xs",
+      "source": "openalex",
+      "published": "2026-11-28",
+      "authors": "Tanisha Singh",
+      "abstract": "This conceptual paper examines how predictive analytics can be used strategically and ethically in recruitment and selection to improve hiring decisions in organizations. Traditional hiring relies heavily on subjective judgement and unstructured interviews, which introduces cognitive bias, costly mis-hires, long vacancy periods and early voluntary turnover. The study asks how predictive HR analytics can address these problems while protecting fairness and candidate privacy. Using a qualitative, non-empirical design, the paper synthesises peer-reviewed literature from 2012 to 2026, following systematic review protocols (PRISMA and SPAR-4-SLR). The findings are mapped onto four theories: the Resource-Based View, Task-Technology Fit, the Ability-Motivation-Opportunity framework and Institutional Theory. The scope covers six applications: algorithmic resume screening, candidate assessment, job performance prediction, person-job and person-organization fit matching, pre-hire flight risk forecasting, and Explainable AI (XAI) decision transparency. It also reviews benefits, data and technological challenges, privacy and algorithmic bias. The key contribution is an integrative framework linking data inputs, predictive tools, moderating governance controls and mediating outcomes to distal firm performance, expressed through six testable propositions. These propose that clean, integrated data supports adoption; that predictive screening reduces recruiter bias and improves accuracy; that it shortens time-to-fill and lowers cost-per-hire; that fit and flight-risk profiling improve quality of hire and reduce early attrition; and that human-in-the-loop oversight, XAI and bias audits strengthen effectiveness and perceived procedural justice. The paper concludes with a five-step managerial roadmap and directions for empirical validation, including PLS-SEM testing. As a conceptual study, its propositions remain untested.",
+      "score": 7,
+      "matched_terms": [
+        "ai",
+        "hiring",
+        "job"
+      ]
+    },
+    {
+      "title": "Sánchez, Feijóo, or Abascal? Speaker Attribution and Ideological Congruence in LLM Personas Reading Posts on X of the Leaders of the Three Main Parties of the 29N General Election in Spain",
+      "url": "https://arxiv.org/abs/2611.29765v2",
+      "source": "arxiv",
+      "published": "2026-11-22",
+      "authors": "Víctor Yeste, Candida Maria Greco, Paolo Rosso, Andrea Tagarelli",
+      "abstract": "Source cues are central to political communication, yet reception studies with large language model (LLM) personas as synthetic audiences have not tested whether personas respond to who speaks and not only to what is said. With Spain's general election of 29 November 2026 in mind, we run a speaker-attribution experiment using 1,075 anonymised X posts by the leaders of PSOE, PP and VOX on four topics (the economy and employment, household costs, immigration and corruption) and 791 distinct value-grounded, LLM-generated personas. Each post was assigned to 300 topic-selected persona profiles, 150 grounded in the Inglehart-Welzel cultural map and 150 in Moral Foundations Theory, under four conditions: no author, Sánchez, Feijóo or Abascal, yielding 322,470 complete persona-post quartets. Naming any leader lowered support for identical text, with the penalty for Abascal nearly twice as large as those for Sánchez and Feijóo. The penalty follows the persona's elicited left-right self-placement (ideological congruence): left personas spare Sánchez and right personas spare Feijóo, although ideology was never in the message-evaluation prompt. Corruption posts were penalised under every name, whereas on other topics the ideologically closest leader generally produced little or no penalty. The leader order matches public opinion in 48 CIS barometers (2022-2026) in all three groups and the sign of all twelve differences, but fits barometers before the model's 2024 knowledge cutoff better than recent ones. Our findings demonstrate that LLM personas evaluate political speakers through systematic, value-congruent priors: however, while they replicate human candidate rank-orders across survey barometers, this alignment is ordinal rather than quantitative, highlighting their utility for controlled source-effect experiments though not as substitutes for empirical public opinion surveys.",
+      "score": 7,
+      "matched_terms": [
+        "employment",
+        "large language model",
+        "llm"
+      ]
+    },
+    {
+      "title": "Predicting the behavioral intentions of businesses to use advanced artificial intelligence technologies with an ordinal random forest approach",
+      "url": "https://doi.org/10.1007/s44163-026-02818-4",
+      "source": "openalex",
+      "published": "2026-11-27",
+      "authors": "János Szenderák, L. Erdey, Claudia Diana Sabău-Popa, Anita Kiss, Dóra Gazdag-Kerezsi, Péter József Lengyel",
+      "abstract": "Recently, advanced artificial intelligence (AI) has received considerable attention. However, research on technology acceptance and intention to use in business has been underutilized. In this study, we predicted behavioral intention (BI) to use advanced AI technologies among micro-, small-, and medium-sized enterprises (MSMEs) in Hungary and Romania using novel ordinal random forest methods. Under the UTAUT (unified theory of acceptance and use of technology) framework, we utilized predictors related to firm performance expectancy, effort expectancy, social influence, and facilitating conditions. Our results showed that BI was primarily influenced by a firm’s expectations and internal factors. Conversely, peer pressure from consumers or competitors had little to no impact. In Hungary, technical compatibility and performance expectations related to productivity, efficiency, and long-term business goals were the strongest predictors of BI. Conversely, in Romania, supportive management mentality, employee knowledge, and employee-related and infrastructural readiness made the largest predictive contribution.",
+      "score": 6,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "productivity"
+      ]
+    },
+    {
+      "title": "The Digital Transformation Paradox in India: Productivity Gains, Employment Insecurity and Economic Vulnerability in the Age of Artificial Intelligence",
+      "url": "https://doi.org/10.5281/zenodo.24553093",
+      "source": "openalex-employment",
+      "published": "2026-11-26",
+      "authors": "Krushnakant Madhukar Rakte",
+      "abstract": "",
+      "score": 6,
+      "matched_terms": [
+        "artificial intelligence",
+        "employment",
+        "productivity"
+      ]
+    },
+    {
+      "title": "A Discussion of Human–AI Communities and the Conditions of Post-Labor Participation",
+      "url": "https://zenodo.org/records/24519178",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Wanhong HUANG",
+      "abstract": "Increasingly capable artificial production raises a question about how people obtain continuing opportunities for inquiry, culture, care, and collective judgment. This paper examines human–AI communities under differentiated post-labor scenarios through the conversion of productive capabilities into maintained opportunities. Cooperative circuits connect differentiated contributions with recurrent provision. Authorized credit setoff, reduced personal monetary eligibility, and renewed material, epistemic, and care conditions identify different changes. Human fairness reports, mandate-relative AI acceptance, public justification, and durable access require distinct evidence. A sustained transition case then examines how provision is constituted across unequal ownership, wage dependence, public capacity, education, and care. Free service access, member-controlled gains, and a negotiated federation undertaking change different relations. Outside finance, shared ecological limits, source permissions, and inherited duties remain consequential. Philosophical analysis connects released time with capabilities, learning, plural initiative, convivial tools, and freedom from continuous demonstrable contribution. A critical evidence review separates exposure, situated productivity, learning, and observed labor outcomes. Task-relative representations and finite allocation, donation, temporal, workload, invoice, and readiness constructions identify limited implications under stated premises. Archives, historical agents, representative voice, and viable refusal enter the conditions of later use and institutional revision. Community-specific constitutions and reciprocal institutions remain configurable. The research programme follows the formation, operation, and revision of provision across communities. Extensive artificial production remains a scenario, with practical adequacy and empirical importance subjects of further investigation.",
+      "score": 6,
+      "matched_terms": [
+        "ai",
+        "productivity",
+        "wage"
+      ]
+    },
+    {
+      "title": "Chairs, scans and algorithms: orthodontic practice management in Massachusetts — artificial intelligence, the digital workflow and the delegated orthodontic assistant as levers of capacity and profitability: a narrative review with a national Inte",
+      "url": "https://doi.org/10.53499/sfjeasv6n2-110",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Henrique Schultz Lacerda Guimarães, Camila Araújo da Hora Relvas, Israel Pereira Carniel, Ana Flávia Borges de Paula, Ana Paula Barreto Cohen, Adrielen Henrique Picoli",
+      "abstract": "Orthodontic practices in the United States face a margin squeeze: production is flat, overhead is rising and chairside staff are scarce. Massachusetts concentrates these pressures, combining one of the highest dentist densities in the country with dental assistant wages about one-fifth above the national median and a detailed regulation of what assistants may do. This narrative review examines how artificial intelligence (AI), the digital orthodontic workflow and the delegation of procedures to dental assistants can be combined to increase capacity and profitability without lowering the standard of care. PubMed-indexed literature and official and professional sources (Massachusetts Board of Registration in Dentistry, MassHealth, Bureau of Labor Statistics, American Dental Association, American Association of Orthodontists and practice surveys) were examined up to November 2026. AI-assisted remote monitoring reduced in-office visits by 23% to 33% in cohort studies without loss of treatment accuracy, and a digital adolescent pathway reduced chair time by 45%. Indirect bonding shortens chairside time but lengthens total working time, so its return depends on who performs the laboratory stage. Massachusetts regulation allows trained assistants to place and remove archwires, separators and ligatures and to remove fixed appliances, while final positioning of bonds and bands, diagnosis and treatment planning remain with the dentist. An integrated model is proposed in which technology moves work away from the chair and delegation moves the remaining chairside work to the appropriate team member. The national interest of the problem, the limitations of the study and suggestions for future research are discussed.",
+      "score": 6,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "wages"
+      ]
+    },
+    {
+      "title": "How Artificial Intelligence and Economic Automation May Reshape China's Tax Base and Fiscal Architecture",
+      "url": "https://soapubs.com/index.php/FEI/article/view/3404",
+      "source": "openalex-employment",
+      "published": "2026-11-28",
+      "authors": "Bing Chen",
+      "abstract": "This study examines how artificial intelligence and economic automation may reshape China's tax base and fiscal architecture. It begins from a comparative backdrop: the United States finances much of its spending through direct income and payroll taxes, whereas China's system remains anchored in transaction-based levies such as value-added tax. Using selected fiscal indicators with their definitions and comparability limits stated, it shows that income taxes account for about 31.1 percent of China's national tax revenue, whereas income taxes plus social-insurance receipts represent about 85 percent of U.S. federal receipts (FY2023), a wider aggregate drawn from a different statistical universe. It makes three contributions: it traces how automation may shift taxable value from labor earnings toward capital returns and platform intangibles; it assesses China's institutional response, from the 2026 VAT Law to environmental, property, and social-security financing; and it develops an AI-enabled administrative framework with human-in-the-loop safeguards and conditional scenarios for the tax base through 2100. It concludes that the resilience of China's fiscal system depends less on any single tax than on the breadth and adaptability of its revenue bases, and states its incremental contribution relative to my earlier work.",
+      "score": 5,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "earnings"
+      ]
+    },
+    {
+      "title": "A systematic review of benchmark performance in deep learning for video super-resolution and restoration",
+      "url": "https://doi.org/10.62486/978-9915-9966-3-9.ch07",
+      "source": "openalex",
+      "published": "2026-12-30",
+      "authors": "Rolando Eslava Zapata, Rómulo Esteban Montilla, Edixon Javier Chacón Guerrero",
+      "abstract": "Introduction: The experimental literature on generative artificial intelligence and worker productivity has grown rapidly, but its results have not been synthesized by productivity dimension. Methods: A systematic review",
+      "score": 4,
+      "matched_terms": [
+        "artificial intelligence",
+        "productivity",
+        "worker"
+      ]
+    },
+    {
+      "title": "Cloud Computing and the Future of IT Employment: An Evidence-Based Study of Skills and Occupational Changes",
+      "url": "https://doi.org/10.22214/ijraset.2026.85889",
+      "source": "openalex",
+      "published": "2026-11-30",
+      "authors": "Km Sapna, Sushil Kumar Sharma",
+      "abstract": "Cloud platforms now host most new enterprise software, and this shift is altering both the tasks IT professionals perform and the skills employers look for. This paper triangulates four public sources: the Stack Overflow Developer Survey 2025 (24,258 respondents who answered the cloud-development question), the Flexera State of the Cloud surveys (2021, 2023, 2025 and the 2026 release), the World Economic Forum Future of Jobs Report 2025 and the NASSCOM Strategic Review 2025. Two-proportion z-tests, a Wilcoxon signed-rank test and Spearman rank correlation were applied to 16 cloud, container, infrastructure-as-code and observability technologies. Professional developers reported higher use than learners for 12 of the 16 technologies (Wilcoxon W = 15, p = 0.011) and 9 of these differences survive a Bonferroni correction; learners led for Google Cloud and IBM Cloud, and Cloudflare and Heroku showed no difference. Professional-to-learner ratios were highest for Prometheus (3.49×), Terraform (3.14×), Datadog (2.79×) and Kubernetes (2.68×), which suggests that these skills are acquired mainly at work. In the Flexera editions examined, 75–78% of organisations named lack of resources or expertise as a challenge, 81% now use generative AI, and 63% of employers surveyed by the World Economic Forum see skill gaps as the main barrier to transformation. A role-transition framework that maps seven traditional IT roles to cloud-era roles is proposed, with implications for professionals, employers and academic institutions.",
+      "score": 4,
+      "matched_terms": [
+        "employment",
+        "generative ai",
+        "jobs"
+      ]
+    },
+    {
+      "title": "Machine learning in econometrics",
+      "url": "https://doi.org/10.1108/fteco-07-2026-0050",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Martin Huber",
+      "abstract": "This discussion provides an introduction to and survey of machine learning methods in econometrics, covering both predictive and causal applications. We first consider supervised machine learning for predicting or forecasting an outcome of interest, such as wages, credit default, or product demand, including penalized regression, tree-based methods, support vector machines, and boosting, followed by neural network architectures. Next, we discuss unsupervised learning, which aims to detect patterns in data without a predefined outcome variable, covering clustering methods that group observations by similarity and dimensionality reduction techniques that extract compact representations of high-dimensional data. We then turn to causal machine learning for treatment evaluation, such as assessing the impact of job training programs on employment or of price changes on demand, covering average treatment effect estimation via data-adaptive control of confounders using double machine learning, treatment effect heterogeneity analysis based on causal forests, optimal policy learning to target subpopulations for whom treatment is most beneficial, and reinforcement learning for dynamic treatment allocation. We also discuss the implications of artificial intelligence-generated variables for causal analysis. Finally, we provide an introduction to causal discovery, which aims to learn causal structures among multiple variables from observational data in a data-driven manner.",
+      "score": 4,
+      "matched_terms": [
+        "artificial intelligence",
+        "employment",
+        "job",
+        "wages"
+      ]
+    },
+    {
+      "title": "Universal Basic Capital: A Review of Economic Implications of Robotized Wealth Distribution",
+      "url": "https://doi.org/10.65649/7nxcj760",
+      "source": "openalex-employment",
+      "published": "2026-11-27",
+      "authors": "Luka Chkheidze",
+      "abstract": "Automation, artificial intelligence, and robotics are reshaping the structure of the global economy. While these technologies raise productivity, they also concentrate returns among the owners of automated capital and widen the gap between labour income and capital income. Universal Basic Capital (UBC) is a redistributive model in which a share of the wealth generated by robots and AI is pooled and paid out to every citizen, most commonly as a periodic dividend. This review brings together evidence on global output, stock-market capitalisation, and robotisation trends, and it translates those figures into per-capita income estimates under a range of automation scenarios. The paper then examines three financing routes for UBC: robot taxes, sovereign wealth funds, and direct dividend payments. It weighs the fiscal, social, and ethical arguments, draws lessons from the Alaska Permanent Fund, the Norwegian Government Pension Fund, and the European debate on taxation of automation, and closes with a research agenda built around measurement, piloting, and international coordination.",
+      "score": 3,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "productivity"
+      ]
+    },
+    {
+      "title": "Classical no-reference image quality metrics and human judgments of artificially generated images",
+      "url": "https://doi.org/10.62486/978-9915-9966-3-9.ch03",
+      "source": "openalex-employment",
+      "published": "2026-12-30",
+      "authors": "Héctor Aaron Arellano Cruz, Victor Manuel Martínez García, Yennifer Díaz Romero, Celso Fernando Benítez de la Herrán, Rosa Edilma Garzón González, A Suárez",
+      "abstract": "Introduction: Whether the diffusion of artificial intelligence among firms is associated with the level of one-person self-employment in knowledge-intensive activities is not established at the country level. Methods: An",
+      "score": 2,
+      "matched_terms": [
+        "artificial intelligence",
+        "employment"
+      ]
+    },
+    {
+      "title": "Data Centers: The Error of Generalizing Environmental and Socioeconomic Impacts. The Need for a Contextualized Assessment of Computing Infrastructure in Brazil and Worldwide",
+      "url": "https://arxiv.org/abs/2611.34272v1",
+      "source": "arxiv",
+      "published": "2026-11-25",
+      "authors": "Elzo Brito dos Santos Filho",
+      "abstract": "The rapid expansion of artificial intelligence and cloud computing has intensified debates about the environmental and socioeconomic impacts of data centers, including electricity and water consumption, noise, land use, and employment. A recurring methodological problem in these debates is the use of global data, or of evidence produced in a particular country, to draw conclusions about facilities located in very different settings. This paper argues that the impacts of a data center depend on the geographic, climatic, energy, technological, economic, and regulatory conditions of the territory where it operates, and must therefore be assessed at the appropriate territorial and technological scale. Using Brazil as a case, we discuss the country's predominantly renewable electricity mix and the curtailment of renewable generation, the reported prevalence of closed-loop cooling, national and municipal noise regulations, the water-efficiency requirement of the new Redata tax regime, and the ongoing litigation over the Pec{é}m data center in the state of Cear{á}. We also examine a recent study of data centers in Northern Virginia, showing the limits of its external validity and of its noise measurements. We propose a multiscale assessment framework and conclude that international evidence should inform which questions are asked, not predetermine the answers -- a principle that applies equally to claims of harm and to claims of safety.",
+      "score": 2,
+      "matched_terms": [
+        "artificial intelligence",
+        "employment"
+      ]
+    },
+    {
+      "title": "Unjust developments: Building inequalities in Ethiopia's capital By MarcoDi Nunzio. New York: Fordham University Press, 2026. 288 pp.",
+      "url": "https://doi.org/10.1111/amet.70153",
+      "source": "openalex-employment",
+      "published": "2026-11-25",
+      "authors": "Sarah Howard",
+      "abstract": "BuildingInequalities in Ethiopia's Capital, is a multifaceted ethnography of the many different actors involved in Addis Ababa's construction boom in the 2010s and early 2020s.Following evicted and displaced residents, construction workers, contractors, developers, planners, and architects whose experiences shaped and were shaped by the rapidly changing city, Di Nunzio shows how \"building is not merely a technical endeavor but a field of contention, shaped by intersecting and often conflicting senses of urgency and priorities\" (p.222). By developing a nuanced argument about how this \"field of contention\" ultimately fails the urban poor, Unjust Developments examines urban regeneration that promises to be transformative for rich and poor alike, showing how it instead denies \"the right to city\" for communities and further deepens injustice. From Henri Lefebvre to David Harvey, this argument is a bedrock of critical urban studies and urban anthropology, often based on a belief that this outcome is a structural inevitability under neoliberal capitalism. Using Addis Ababa as a timely case study, Di Nunzio acknowledges deepening inequalities while also arguing that urban development is a field of persistent struggle for a future \"otherwise.\" In contrast to his previous book, The Art of Living (Cornell University Press, 2019), in which the protagonists were street-level hustlers, this book provides perspectives from multiple layers of society, from daily laborers to superstar architects, and the book's focus on domestic actors represents both an ethnographic and an epistemological commitment (p.10). Drawing on more than a decade of research in the city, Di Nunzio skillfully brings together these varied standpoints, experiences, and types of expertise with anthropological theory and political philosophy. In doing so, he convincingly argues that injustice and inequality result from both individual and collective action, and that they are shaped by historical contingency. Drawing on the moral philosophy of Iris Young, Unjust Developments contends that \"identifying the terrain of actions, convergences, and practices\" that shape construction booms can All rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies.",
+      "score": 2,
+      "matched_terms": [
+        "artificial intelligence",
+        "workers"
+      ]
+    }
+  ]
+}
