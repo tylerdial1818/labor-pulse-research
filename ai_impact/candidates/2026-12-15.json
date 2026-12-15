@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "collected": "2026-12-15",
+  "since": "2026-12-05",
+  "sources": [
+    {
+      "id": "arxiv",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "id": "openalex",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "id": "openalex-employment",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "id": "nber",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "id": "brookings",
+      "ok": false,
+      "error": "ParseError: undefined entity: line 57, column 0"
+    },
+    {
+      "id": "epi",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "stanford-del",
+      "ok": false,
+      "error": "ParseError: syntax error: line 1, column 0"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Workforce Displacement and Reskilling in the AI Economy",
+      "url": "https://doi.org/10.5281/zenodo.25150294",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Nneka Anne Amadi",
+      "abstract": "Claims about artificial intelligence and work run from the loss of nearly half of all jobs to effects too small to detect. This paper synthesizes secondary evidence on displacement and reskilling linked to AI, including generative AI, from published research, official statistics, international-organization reports, and employer announcements retrieved in November 2026, and adds an analytical model and an econometric test on official data. It compares exposure estimates, reviews studies of observed employment and earnings, weighs the literature on the costs of job loss and on training, and examines national reskilling programs, differences by age, gender, and education, and developing economies, with attention to Nigeria. Exposure estimates differ severalfold and have not predicted observed job loss. The most consistent signal is weaker hiring of young workers in exposed occupations in United States payroll data, set against null or very small earnings effects in Danish records. A model of junior and senior hiring shows how employment in an occupation can hold steady while entry-level hiring falls. A two-way fixed-effects analysis of 22 United States occupational groups across six Occupational Employment and Wage Statistics releases, 2019 to 2025, finds no detectable post-2022 employment difference by language-model exposure (coefficient 0.0608, cluster-robust standard error 0.0767) and a wage difference that disappears once group trends are allowed. Evaluations of AI-specific reskilling are almost absent, and sector-focused programs show the largest measured gains. The evidence supports measuring hiring directly and evaluating training, not confident forecasts. Keywords: artificial intelligence; labor displacement; reskilling; task-based exposure; active labor market policy; generative AI; Nigeria",
+      "score": 16,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "displacement",
+        "earnings",
+        "employment",
+        "entry-level",
+        "generative ai",
+        "hiring",
+        "job",
+        "jobs",
+        "labor market",
+        "occupation",
+        "occupations",
+        "wage",
+        "workers",
+        "workforce"
+      ]
+    },
+    {
+      "title": "**The Augmented Workforce: Navigating the Impact of Generative AI on Global Employment and Graduate Pathways**",
+      "url": "https://doi.org/10.5281/zenodo.25121778",
+      "source": "openalex-employment",
+      "published": "2026-12-12",
+      "authors": "Sudhakar Geruganti",
+      "abstract": "### **ALTERNATIVE TITLE****Beyond Replacement: How Task Automation, Entry-Level Disruption, and Human-AI Complementarity are Reshaping the Future of Work** ### **SUBTITLE****An Analysis of the Differential Impacts of Artificial Intelligence on White-Collar Labor, the Entry-Level Dilemma, and Strategic Recommendations for an Inclusive Economic Transition** --- ### **DETAILED DESCRIPTION** **Overview and Context**The rapid integration of Generative Artificial Intelligence (AI) into the global economy has sparked widespread anxiety regarding job displacement. Across many nations—particularly those characterized by a high demand for secure, graduate-level employment—the societal conditioning that heavily correlates university degrees with job security is being challenged by the realization that AI can often write code, draft reports, and respond to queries faster than humans. This research paper cuts through the public hysteria to examine the nuanced reality of AI's impact on the workforce, arguing that the future of employment will be determined not by the technology itself, but by the systemic choices made regarding equitable access, educational reform, and corporate restructuring. **Core Arguments and Theoretical Framework**The paper establishes a critical distinction between **\"exposure\"** and **\"replacement.\"** It argues that while many occupations are highly exposed to AI, this does not equate to total job elimination. Instead, Generative AI primarily acts as a task-automation tool. By analyzing historical technological shifts and economic labor trends, the paper demonstrates that AI will eliminate specific routine tasks (like basic data entry or repetitive clerical work) while transforming roles to require higher-level oversight, creativity, and strategic thinking. The key determinant of future workforce success is **human-AI complementarity**—the ability of workers to leverage AI to enhance their productivity rather than compete against it. **The Differential Impact**The paper highlights a paradoxical shift in labor disruption. Unlike previous industrial revolutions that primarily affected manual laborers, Generative AI focuses on language, information processing, and routine cognitive tasks. Consequently, it is the highly educated, urban, and formal sector workforce (white-collar workers) that faces the most immediate exposure. Conversely, much of the global informal and manual workforce (blue-collar workers) remains largely unaffected. This creates a scenario where the demographic most conditioned to seek secure office jobs is the most vulnerable to disruption. **The Entry-Level Dilemma**A central focus of the paper is the looming crisis for new graduates. Companies traditionally assign routine, repetitive tasks to entry-level employees. Because AI excels at these exact tasks, there is a growing risk that companies will require fewer fresh graduates, exacerbating youth unemployment globally. The paper warns of a \"gradual exclusion\" of young workers from the labor market, which threatens to break the traditional pipeline of developing future senior experts and managers. **Strategic Recommendations**To mitigate these risks and harness AI for economic growth, the paper proposes actionable strategies:1. **Educational Reform:** Universities must integrate AI technologies into everyday teaching across all disciplines, not just STEM fields, ensuring graduates enter the workforce with the skills to manage AI systems.2. **Corporate Restructuring:** Companies must create apprenticeship models where fresh graduates supervise and work alongside AI, maintaining a pipeline of experienced professionals.3. **Inclusivity:** AI technologies must be made effective in local languages and accessible through basic digital devices to prevent the benefits from being monopolized by urban, English-speaking elites.4. **Policy Making:** Governments must conduct periodic labor surveys to monitor task allocation, employment rates, and wages, ensuring proactive rather than reactive policy interventions. **Conclusion**Ultimately, the paper concludes that Generative AI does not signify the obsolescence of the human workforce, but rather a fundamental restructuring of how work is performed. Without deliberate, systemic choices—ranging from educational reform to inclusive technological development—the potential of the younger generation could be undermined. The future of the global workforce will be shaped not by the algorithms themselves, but by the societal choices made regarding who gets access to the opportunities they create.",
+      "score": 16,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "displacement",
+        "employment",
+        "entry-level",
+        "generative ai",
+        "job",
+        "jobs",
+        "labor market",
+        "occupations",
+        "productivity",
+        "unemployment",
+        "wages",
+        "workers",
+        "workforce"
+      ]
+    },
+    {
+      "title": "Artificial Intelligence and Its Impact on Employment, Productivity and Economic Growth in India: Opportunities and Challenges (2020 – 2026)",
+      "url": "https://doi.org/10.5281/zenodo.25078569",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Raju Ghanshyam Shrirame, Rupali Tilakchand Bopche",
+      "abstract": "AbstractArtificial Intelligence (AI) has emerged as one of the most significant technologicaldevelopments influencing the structure and performance of modern economies. Its applicationsin machine learning, natural language processing, robotics, predictive analytics, computer visionand generative AI are transforming production systems, business operations, publicadministration and labour markets. In India, the growing adoption of AI between 2020 and 2026has created new opportunities for economic development while raising important questionsconcerning employment, labour productivity, income distribution and inclusive growth. Thepresent study, entitled “Artificial Intelligence and Its Impact on Employment, Productivity andEconomic Growth in India: Opportunities and Challenges (2020–2026),” examines therelationship between technological advancement and economic transformation in the Indianeconomy. The principal purpose of this research is to analyse how AI adoption influencesemployment patterns, the nature of work, labour productivity and economic growth in India. Thestudy also investigates the sector-wise implications of AI in agriculture, manufacturing, banking,financial services, information technology, education, healthcare, retail trade and logistics. Particular attention is given to the changing relationship between human labour and intelligenttechnologies. AI can automate repetitive and routine tasks, reduce operational costs, improvedecision-making and increase the efficiency of production. At the same time, its adoption maycreate employment displacement in selected occupations, alter skill requirements and widen thegap between workers possessing advanced technological skills and those with limited access todigital education and training. The study adopts a descriptive and analytical research designbased primarily on secondary data and published literature. Relevant information is drawn fromgovernment publications, economic surveys, reports of national and international institutions,research articles, policy documents and other credible sources relating to AI, employment,productivity and economic development. The period 2020–2026 is selected because it covers theexpansion of digital economic activities during and after the COVID-19 pandemic, theincreasing use of automation and data-driven technologies, and the rapid development ofgenerative AI applications. Since complete annual data for 2026 may not be available at the timeof analysis, the study treats 2026 as a partial observation period and avoids presenting incomplete information as a full-year outcome. The theoretical foundation of the research drawsupon the theory of innovation and creative destruction, the Solow growth framework, humancapital theory and the task-based approach to technological change. These perspectives helpexplain how technological innovation can improve productive capacity while simultaneouslytransforming occupational structures. The study recognises that AI exposure does notautomatically imply job elimination. In several occupations, AI may complement humancapabilities, improve the quality of work and create demand for new professional skills. Therefore, the employment consequences of AI depend on the nature of tasks, the speed ofadoption, the availability of training, institutional preparedness and the capacity of the economyto generate new employment opportunities. The research further explores the potentialcontribution of AI to economic growth through improvements in productivity, innovation,resource allocation, industrial competitiveness and the development of new products andservices. In agriculture, AI-based forecasting and precision farming can support farmers inmaking informed decisions. In manufacturing, intelligent automation can improve quality controland production efficiency. In banking and financial services, AI can strengthen risk assessment,fraud detection and customer services. Similarly, AI-supported applications in education andhealthcare may improve service delivery, accessibility and institutional efficiency. However,these benefits are accompanied by challenges such as digital inequality, data privacy concerns,algorithmic bias, cyber security risks, inadequate infrastructure, high adoption costs andshortages of skilled workers. The study argues that the economic benefits of AI are not automaticor equally distributed. Their realization requires coordinated policies that combine technologicalinnovation with employment generation, human capital development, social protection andresponsible regulation. India must strengthen digital infrastructure, promote AI education,encourage research and development, support small and medium enterprises, and expanddeskilling and up skilling opportunities for workers affected by technological change. Specialattention should be given to rural areas, informal workers, women, economically weaker sectionsand small enterprises to ensure that the gains from AI are broadly shared. The study concludesthat AI has the potential to become an important driver of India's structural transformation andlong-term economic development. Nevertheless, its contribution to inclusive growth will dependon how effectively the country balances automation with human capabilities, productivityimprovement with employment security, and technological progress with social equity. Ahuman-centered, skill-oriented and inclusive AI policy framework is therefore essential forconverting technological opportunities into sustainable economic development during the periodunder consideration.",
+      "score": 16,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "ai exposure",
+        "artificial intelligence",
+        "displacement",
+        "employment",
+        "generative ai",
+        "job",
+        "labour markets",
+        "occupations",
+        "productivity",
+        "workers"
+      ]
+    },
+    {
+      "title": "Impact of Artificial Intelligence Adoption on Business Productivity and Employment Opportunities in India",
+      "url": "https://doi.org/10.5281/zenodo.25090775",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Daya Shanker Kanaujia",
+      "abstract": "Artificial intelligence (AI) is increasingly being incorporated into business processes through machine learning, natural-language processing, computer vision, predictive analytics, intelligent automation and generative AI applications. These technologies may improve business productivity by reducing processing time, supporting decisions, improving quality, enabling product innovation and reallocating employees towards higher-value activities. At the same time, AI may substitute for selected tasks, alter occupational structures, change skill requirements and affect the number and quality of jobs. The net employment effect is therefore an empirical question rather than an automatic consequence of productivity growth. This paper develops a quantitative framework to examine the relationship between AI adoption, business productivity and employment opportunities in India. It specifies a two-wave firm-level panel design covering 360 firms in selected manufacturing and service clusters, with baseline and twelve-month follow-up observations. The framework distinguishes AI adoption intensity from simple adoption status and considers staff training as a moderator of the relationship between AI adoption and skilled-job share. Outcomes include real value added per worker, net full-time-equivalent employment and the share of skilled employment. The analysis includes descriptive statistics, panel estimation, interaction analysis, robustness checks and safeguards against selection bias and attrition. The paper is a research design and analytical framework, conceptual and methodological in scope, and its hypotheses are theoretical propositions rather than estimated effects. Its contribution is to provide an India-focused, measurable approach for assessing whether AI adoption is associated with productivity improvement and how these gains relate to employment composition and workforce development.",
+      "score": 16,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "artificial intelligence",
+        "employment",
+        "generative ai",
+        "job",
+        "jobs",
+        "productivity",
+        "worker",
+        "workforce"
+      ]
+    },
+    {
+      "title": "AI investment and firm productivity: the role of knowledge flows and managerial digital background",
+      "url": "https://doi.org/10.1108/apjie-07-2026-0141",
+      "source": "openalex",
+      "published": "2026-12-15",
+      "authors": "Wei Jiacong, Hongzhen Lei, Ye Liu",
+      "abstract": "Purpose This study aims to examine the relationship between AI investment and firm-level total factor productivity and investigates the roles of knowledge flows and executives’ digital background. Design/methodology/approach Using data on Chinese A-share listed firms from 2015 to 2024, this study examines the relationship between AI investment and TFP through mediation, moderation, heterogeneity, robustness and endogeneity analyses. Findings AI investment is positively associated with firm-level TFP. The results reveal asymmetric roles of knowledge flows: AI investment is positively associated with both knowledge inflows and outflows, while knowledge inflows show a positive mediating role and knowledge outflows a negative or suppressing mediating role in the AI investment–TFP relationship. Executives’ digital background positively moderates this relationship. The association between AI investment and TFP also varies across groups defined by cash holdings, government support and marketization. Practical implications Firms should strengthen external knowledge absorption, improve knowledge-sharing governance and develop executives’ digital capabilities to support the productive use of AI investment. Social implications The findings may inform policymakers seeking to promote AI-enabled productivity growth. An institutional environment that supports firms’ AI adoption and facilitates knowledge acquisition, integration and application may help improve the economic returns to AI investment and contribute to enterprise digital transformation. Originality/value This study distinguishes the different productivity implications of knowledge inflows and outflows and examines executives’ digital background as a managerial condition shaping the AI investment–TFP relationship. It also explores how this relationship varies across firm contexts.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "productivity"
+      ]
+    },
+    {
+      "title": "Replication package for: AI Readiness, AI Exposure, and Employment in Developing Economies: The Role of Informality, with Evidence from South Asia",
+      "url": "https://doi.org/10.5281/zenodo.25201180",
+      "source": "openalex",
+      "published": "2026-12-14",
+      "authors": "Md. Titu Miah, Mohammad Badruddoza Talukder, Sujon Kumar, Jamee Ahmad, Bonhi Dutta, Rajib Lochan Das",
+      "abstract": "This package contains the data and Stata code that reproduce all results in \"AI Readiness, AI Exposure, and Employment in Developing Economies: The Role of Informality, with Evidence from South Asia\". The study uses a panel of 109 low- and middle-income economies for 2020-2025. It combines the Government AI Readiness Index (Oxford Insights), labor market indicators from the World Development Indicators, occupational employment from ILOSTAT, and the generative AI exposure scores of Gmyrek et al. (2025). The master file code/00_master.do runs all steps in order: panel construction, the country exposure index, two-way fixed effects models, wild cluster restricted bootstrap, Callaway-Sant'Anna difference-in-differences for national AI strategies, readiness pillars, robustness checks and randomization inference. All input data are included, so no download is needed. Run time is about 30-40 minutes in Stata 17. See README.md for details. Code is released under the MIT License. Data compiled from public sources are released under CC BY 4.0; original sources should be cited as listed in README.md.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "ai exposure",
+        "employment",
+        "generative ai",
+        "labor market"
+      ]
+    },
+    {
+      "title": "THE EFFECT OF ARTIFICIAL INTELLIGENCE (AI) ON ECONOMIC GROWTH",
+      "url": "https://doi.org/10.52340/ekonomisti.2026.04.14",
+      "source": "openalex",
+      "published": "2026-12-14",
+      "authors": "Naila Manafova",
+      "abstract": "DOI kodi: 10.52340/ekonomisti.2026.04.14 Annotation. The aim of this study is to assess the impact of the artificial intelligence (AI) market on economic growth in Azerbaijan. The study employs a modified Cobb–Douglas production function that incorporates a new factor of production—AI market capitalization. Statistical modeling of GDP in Azerbaijan demonstrates that growth in AI market capitalization has a significant effect on GDP dynamics in the country. The estimated autoregressive distributed lag (ADL) model of unemployment dynamics in Azerbaijan indicates that artificial intelligence has an ambiguous effect on unemployment. Keywords: AI market, Cobb–Douglas production function, GDP, modeling, unemployment, employment, digital economy. Introduction The modern global economy is undergoing a fundamental transformation driven by digitalization and the widespread adoption of artificial intelligence technologies. Artificial intelligence (AI) represents the foundation of a new generation of digital technologies, the adoption of which can significantly enhance economic efficiency and competitiveness. The economic impact of AI applications in developed countries has become so substantial that AI can increasingly be regarded as a fourth factor of production alongside labor, capital, and natural resources. Significant advances in artificial intelligence have contributed to accelerating economic growth in countries that are actively investing in the digital transformation of their economies. Many researchers consider AI to be one of the most important technologies of our time [1]. The application of AI in high-tech industries is associated with substantial improvements in production efficiency. Unlike robotic automation, in which robots can perform only pre-programmed tasks, AI can identify previously unrecognized patterns and relationships in data and learn autonomously in ways that are not explicitly determined by the underlying software [2]. By 2030, Azerbaijan is expected to have at least two big data processing centers that meet international standards, while the economic impact of artificial intelligence is expected to increase sevenfold compared with its 2026 level. These targets are set out in the government-approved Strategy for the Development of the Digital Economy in Azerbaijan for 2026–2029 [3]. Artificial intelligence is being used across a wide range of sectors worldwide, simultaneously simplifying people\\\\\\\\\\\\\\`s lives and raising concerns about its potential consequences. One point, however, is clear: emerging technologies are substantially transforming labor markets. In recent years, artificial intelligence has been actively adopted in Azerbaijan, primarily with the aim of reducing the burden of routine procedures and improving access to a wide range of services. At the same time, a considerable proportion of the population is concerned about its potential impact on the labor market. Azerbaijan\\\\\\\\\\\\\\`s official unemployment rate has remained slightly above 5% for many years. As of January 1, 2025, the number of officially registered unemployed persons amounted to 217.2 thousand. However, it should be noted that not all unemployed individuals register with the relevant authorities [4]. Methodology The digital economy stimulates economic growth by increasing the productivity of capital and labor and reducing the cost of production [5]. Artificial intelligence has the potential to accelerate economic growth, depending on the manner in which it is implemented and integrated into economic activity [6]. As AI increasingly substitutes for human involvement in the generation of ideas, the digitalization of the global economy may reduce the role of population growth in sustaining accelerated economic development. Artificial intelligence may ultimately contribute to technological singularity, a hypothetical state in which an economy could generate an extremely high level of income within a very short period. In recent years, the number of academic publications examining the impact of artificial intelligence on unemployment has increased significantly [7]. It is important to take into account the fact that the digitalization of the economy contributes to the displacement of low-skilled labor. If AI increases labor productivity and, consequently, accelerates economic growth, a decline in the number of employed persons in the economy should, according to the Cobb–Douglas production function, constrain economic growth. Therefore, studies examining the impact of AI on GDP dynamics pay considerable attention to the effects of information technologies on employment. As artificial intelligence becomes increasingly integrated into economic activity, workers may find it increasingly difficult to compete with machines, while compensation payments associated with job displacement may decline. However, the relationship is not straightforward. As demand for occupations displaced by artificial intelligence declines, their replacement by AI does not necessarily result in an increase in overall unemployment. In this case, the digitalization of the economy may contribute to the creation of new jobs in other sectors of the economy [8]. The adoption of artificial intelligence contributes to a reduction in unemployment, but only under conditions of low inflation [9]. Since inflation tends to increase during periods of economic expansion, this favorable effect gradually weakens. The use of artificial intelligence under conditions of high inflation may lead to an increase in unemployment [9]. The findings of this line of research suggest that the effects of AI adoption may contradict the conventional Phillips curve, which indicates an inverse relationship between inflation and unemployment. There is an ongoing and intensive academic debate over the economic nature of artificial intelligence: should AI be regarded merely as a form of capital or as an entirely new economic resource? This debate necessitates the adaptation of existing economic analytical frameworks to emerging economic realities, thereby underscoring the relevance of this research topic. Some economists conceptualize AI either as a component of technological progress or as a “distinct form of capital,” emphasizing its autonomous characteristics [10, 11]. Under conditions of digital economic transformation, artificial intelligence exhibits properties that cannot be fully accommodated within the traditional framework of labor and capital. In the modern economy, where data and the speed of data processing have acquired substantial economic value, artificial intelligence is gradually emerging as a factor of production whose contribution may be comparable to that of labor and capital in classical economic theory. Accordingly, artificial intelligence can be incorporated as an independent factor of production into the Cobb–Douglas production function alongside capital and labor. Results of the Research For the statistical analysis of the impact of artificial intelligence on economic growth in Azerbaijan, annual data on GDP, AI market capitalization, the number of employed persons, and the number of unemployed persons were collected for the period from 2005 to 2025, inclusive (Table 1). Table 1. Initial Statistical Data [12] Year GDP, million manat AI market in Azerbaijan, million manat Number of employed persons, thousand persons Number of unemployed persons, thousand persons Inflation 2005 12522,5 461,7 4062,3 269,5 61,02 2006 18746,2 583,8 4110,8 266,2 66,10 2007 28360,5 737,8 4162,2 263,2 77,14 2008 40137,2 959,4 4215,5 260,1 93,22 2009 35601,5 1033,1 4271,7 257,4 94,58 2010 42465,0 1146,2 4329,1 258,3 100 2011 52082,0 1236,4 4375,2 254,8 107,86 2012 54743,7 1420,2 4445,3 251,4 109,01 2013 58182,0 1528,0 4521,2 248,3 111,64 2014 59014,1 1577,5 4602,9 245,3 113,17 2015 54380,0 1589,2 4671,6 243,7 117,73 2016 60425,2 1555,9 4759,9 251,6 132,38 2017 70337,8 1688,0 4822,1 257 149,51 2018 80092,0 1826,8 4879,3 260 152,90 2019 81896,2 2083,2 4785,6 263 156,89 2020 72578,1 2158,2 4721,2 368,7 161,22 2021 93203,2 2249,7 4831,1 310,5 171,94 2022 133972,7 2514,8 4901,1 293,3 195,76 2023 123128,4 3028,1 4963,3 286,4 212,96 2024 126524,2 3437,6 5029,8 282,3 217,67 2025 129094,0 3990,0 5105,9 282,8 229,91 Figure 1 illustrates the dynamics of artificial intelligence market capitalization in Azerbaijan. The data presented in the figure indicate that the adoption of AI in Azerbaijan is accelerating. Figure 1. Dynamics of AI Market Capitalization in Azerbaijan, million manat To examine the strength of the correlations between the variables, a correlation matrix was constructed. Table 2 presents the correlation matrix showing the pairwise correlation coefficients between the variables reported in Table 1. Table 2. Correlation Coefficients between the Variables Reported in Table 1 GDP,million manat AI market in Azerbaijan, million manat Number of employed persons, thousand persons Number of unemployed persons, thousand persons Inflation GDP,million manat 1 0,951427 0,920665 0,395705 0,980253 AI market in Azerbaijan, million manat 0,951427 1 0,911929 -0,512921 0,475508 Number of employed persons, thousand persons 0,920665 0,911929 1 0,322538 0,946497 Number of unemployed persons, thousand persons 0,395705 -0,512921 0,322538 1 0,460514 Inflation 0,980253 0,475508 0,946497 0,460514 1 The data presented in Table 2 indicate a strong positive statistical relationship between the capitalization of the AI market in Azerbaijan and the number of employed persons, as well as a significant negative relationship between the AI market and unemployment. Thus, the impact of artificial intelligence on the labor market is transforming the structure of employment but does not result in large-scale unemployment. Artificial intelligence is reshaping the labor market in Azerbaijan by automating routine tasks and generating demand for new digital skills. Particular attention should also be paid to the correlation coefficient between AI market capitalization and inflation. This coefficient is positive, suggesting that the development of artificial intelligence may contribute to higher inflation in Azerbaijan. The relationship between AI market capitalization and the unemployment rate in Azerbaijan is examined next. For this purpose, an autoregressive distributed lag (ADL) model is employed: The coefficient of determination for equation (2) is 0.86, while the Durbin–Watson statistic is 2.1. The White test indicates that there is no evidence of heteroskedasticity in the residuals. Therefore, equation (2) is statistically significant. The economic interpretation of equation (2) suggests that, in the short run, the development of artificial intelligence is associated with a decline in unemployment. However, two years later, an increase in the digitalization of the economy leads to higher unemployment. The development of artificial intelligence (AI) transforms the labor market by reducing routine tasks, reshaping existing occupations, and creating new areas of employment, without immediately resulting in a substantial increase in mass unemployment. The impact of inflation on unemployment dynamics also deserves attention. An increase in inflation is associated with an increase in unemployment, which contradicts the conventional Phillips curve relationship. However, in Azerbaijan, inflation is often of an imported nature, driven by factors such as rising prices in global markets and logistics costs. The unemployment rate in the country is influenced primarily by government programs and overall economic growth rather than directly by changes in consumer prices. Thus, in Azerbaijan, a moderate increase in inflation tends to coincide with a slight increase in the number of registered unemployed individuals. The data presented in Table 2 also indicate a relatively strong positive statistical relationship between AI market capitalization in Azerbaijan and the country\\\\\\\\\\\\\\`s GDP dynamics. Therefore, digitalization appears to have a positive effect on economic growth in Azerbaijan. To examine this relationship, we employ the Cobb–Douglas production function and introduce a new variable representing an additional factor of production. This variable is expenditure on the digitalization of the economy. Let this variable be denoted by AI. The Cobb–Douglas production function can then be specified as follows: Y = a · Kα · Lβ · AIγ , (3) where: Y - GDP; a - proportionality coefficient; K - the value of physical capital used in the production of GDP; L - labor input; AI - the size of the artificial intelligence market; α, β, γ - the respective output elasticities with respect to capital, labor, and digitalization. The value of fixed assets in Azerbaijan at the end of the year was selected as the variable K, while L was represented by the number of persons employed in the economy, and AI by the capitalization of the AI market. After taking the logarithms of equation (3) and estimating the coefficients using the regression method, the following result was obtained: Y = L0.246·AI1.068 (4) DW = 1.83 R = 0.958 The variable K and the proportionality coefficient were excluded from equation (3) because they were found to be statistically insignificant. The coefficient of determination of equation (4) is 0.958, while the Durbin–Watson statistic is 1.83. The White test indicated no evidence of heteroskedasticity. Therefore, GDP dynamics in Azerbaijan respond to changes in the number of persons employed in the economy as well as to the pace of economic digitalization. Since the adoption of artificial intelligence in Azerbaijan is still at an early stage, GDP growth could be substantial if greater investment is directed toward the digital transformation of the economy in Azerbaijan. Conclusion The study demonstrates that the development of artificial intelligence (AI) in Azerbaijan has a dual and structural impact on unemployment dynamics. While it does not lead to a sharp increase in overall unemployment, it accelerates the transformation of occupations and increases the risks faced by low-skilled workers. Globally, AI also poses risks to routine occupations. At the same time, the findings of this study indicate that AI has a positive effect on output in Azerbaijan. Artificial intelligence contributes significantly to GDP growth through process automation, increased labor productivity, and cost optimization in the real sector of the economy. According to estimates by analysts, the adoption of artificial intelligence could increase global GDP by 7–15% over the next decade. This study develops a modified Cobb–Douglas production function by incorporating a variable reflecting the digitalization of the economy. The modified production function makes it possible to establish a statistically significant relationship between employment, AI market capitalization, and GDP dynamics. Given the rapid development of artificial intelligence, the government should take measures to prevent the social marginalization of the population. The increasing adoption of artificial intelligence (AI) in Azerbaijan produces a dual effect: on the one hand, it accelerates economic modernization; on the other hand, it creates risks of marginalization for certain groups in the labor market. The main risks include the digital divide, job displacement, and growing inequality, which require timely and effective social policy measures. References Generative AI at work / E.Brynjolfsson, D.Li, L.R.Raymond //NBER Working Paper. - 2023. - № w31161. - DOI: 10.3386/w31161. Autor D. The Labor market impacts of technological change: From unbridled enthusiasm to qualified optimism to vast uncertainty // NBER Working Paper. - 2022. - № w30074. - DOI: 10.2139/ssrn.4122803. Aliyev Launches the Digital Economy: AI and Big Data [Electronic resource]. Available at: https://haqqin.az/newsarchive/369160 Will Artificial Intelligence Replace Human Labor in Azerbaijan? [Electronic resource]. Available at: https://zerkalo.az/zamenit-li-iskusstvennyj-intellekt-chelovecheskij-trud-v-azerbajdzhane/ Bukht R., Heeks R. Defining, conceptualising and measuring the digital economy // Development Informatics working paper. - 2017.- №68. - P. 1-7. Artificial Intelligence and economic growth / P. Aghion, B.F.Jones, C.I.Jones // National Bureau of Economic Research. Cambridge. Working Paper. - 2017. - №23928. Economics of Artificial Intelligence: Implications for the future of work / E. Ernst, R. Merola, D.Samaan // IZA Journal of Labor Policy. - 2019. - №9 (4). - P. 1-35. - DOI: 10.2478/ izajolp-2019-0004. Su, G. Unemployment and the AI Age // AI Matters. - 2018. - №3(4). - P. 35-43. - DOI: 10.1145/3175502.3175511. Mutascu, M. Artificial intelligence and unemployment: New insights // Economic Analysis and Policy.-2021.-№69.-P.653-667.-DOI: 10.1016/j.eap.2021.01.012.hal-03528263. Brynjolfsson E., McAfee A. The Second Machne Age: Work, Progress and prosperity in a time of brilliant technologies. - New York: W.Norton&Company, 2014. - 306 p. Acemoglu D. Harms of AI // NBER Working Paper. - 2021. №29247. The State Statistical Committee of the Republic of Azerbaijan [Electronic resource]. Available at: https://www.stat.gov.az",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "artificial intelligence",
+        "displacement",
+        "employment",
+        "generative ai",
+        "job",
+        "jobs",
+        "labor market",
+        "labor markets",
+        "occupations",
+        "productivity",
+        "unemployment",
+        "workers"
+      ]
+    },
+    {
+      "title": "Generative AI and Jobs: Who Is Exposed, Who Benefits, and Why Change Has Been Slow",
+      "url": "https://doi.org/10.58445/c6y9wm95",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Dokyoung Kwon",
+      "abstract": "Historically, automation has largely been utilised for performing standard functions within manufacturing and office environments. Unlike previous forms of automation, generative artificial intelligence (such as ChatGPT) can create, summarise and analyse information - key functions of many high income office roles. Three issues are analysed here. Firstly, which occupations are most exposed to generative AI? To what extent is this likely to result in automation (job substitution) or augmentation (support for a worker)? Has this already been reflected within labour market statistics? I analysed seven U.S. occupations by breaking down each into component functions from the O*NET database. A large language model was then used to analyse and predict for each function, the probability that it could be fully automated by AI, the probability that it could be augmented by AI and the probability that it would remain largely unaffected by AI. These predictions were compared with employment and wage statistics obtained from the U.S. Bureau of Labor Statistics. Occupations with the highest overall exposure were accountants, marketing managers, paralegals and software developers (all between 85-88%) whereas carpenters were least exposed (44.5%). For six out of the seven occupations, augmentation potential was higher than automation potential. However, for the lowest income occupation analysed (customer service representatives) automation potential (48.2%) was greater than augmentation potential (34.5%). Employment increased across all seven occupations between 2015 and 2023 so there has as yet been no indication of employment decline. I contend that this is partly due to the fact that people have embraced AI technology far quicker than companies have adapted business processes. Overall, these findings imply that whilst high income earners are likely to benefit most from AI advances, office based low income workers are most at risk of seeing their functions automated.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "chatgpt",
+        "employment",
+        "generative ai",
+        "job",
+        "jobs",
+        "labour market",
+        "large language model",
+        "occupation",
+        "occupations",
+        "wage",
+        "worker",
+        "workers"
+      ]
+    },
+    {
+      "title": "Artificial Intelligence and the Transformation of the Labor Market: A Contemporary Interpretation of Economic Theory",
+      "url": "https://semantjournals.org/index.php/AJBP/article/view/4586",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Bekzod Abdijalilovich Iskandarov, Ibadullayev Shoxruxbek",
+      "abstract": "Background: Advances in artificial intelligence (AI), especially generative models, have renewed the debate over whether technology destroys or creates work. Objective: This article examines how established economic theories of technological change explain the effects of AI on employment, wages, and productivity. Methods: A structured narrative review of foundational theoretical and empirical studies was conducted and organized thematically. Results: The task-based framework explains AI's effects better than the traditional skill-based view: AI displaces some tasks, reinstates others through new tasks, and raises productivity unevenly. Early evidence on generative AI shows sizeable gains, concentrated among less experienced workers, while distributional risks depend on how gains are shared and on the direction of technological development. Conclusion: The effects of AI on labor markets are not predetermined; they depend on whether technology is directed toward augmenting workers or replacing them, and on supporting institutions and policy.",
+      "score": 14,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "generative ai",
+        "labor market",
+        "labor markets",
+        "productivity",
+        "wages",
+        "workers"
+      ]
+    },
+    {
+      "title": "The Influence of AI Anxiety and Career Adaptability on the Employability of Senior Undergraduates in Kupang as Prospective Workers in the Age of Artificial Intelligence",
+      "url": "https://doi.org/10.65792/jombinov.v2i4.62",
+      "source": "openalex",
+      "published": "2026-12-30",
+      "authors": "Jesicca L. Arbiana, Maria Sogen",
+      "abstract": "This study analyzes the effects of AI anxiety and career adaptability on the employability of senior undergraduate students in Kupang, including the mediating role of career adaptability. A quantitative cross-sectional survey of 287 senior students from universities in Kupang. The data were analyzed using PLS-SEM and bootstrapping with 5,000 subsamples. Based on Career Construction Theory and Conservation of Resources Theory, the results show that AI anxiety has a negative effect (β = −0.131) and career adaptability has a strong positive effect (β = 0.526) on employability. Together, they explain 33.2% of the variance in employability, and career adaptability mediates part of the effect of AI anxiety (53.12% of the total effect). This study examines both variables simultaneously in the largely unexplored nonmetropolitan labor market of Eastern Indonesia. Higher education institutions need to prioritize strengthening students’ career adaptability and practice-based AI literacy. Local governments need to complement these efforts with internship programs and initiatives to connect graduates with the job market. The cross-sectional design, self-reported data, and single-city sample limit claims of causality and generalizability. Further research is recommended to use a longitudinal design, examine the dimensions of AI anxiety, and include structural factors.",
+      "score": 13,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "job",
+        "labor market",
+        "workers"
+      ]
+    },
+    {
+      "title": "Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI",
+      "url": "https://arxiv.org/abs/2612.22768v1",
+      "source": "arxiv",
+      "published": "2026-12-14",
+      "authors": "Qing Xiao, Hancheng Cao, Arvind Karunakaran",
+      "abstract": "Occupational authority rests on expertise and on the capacity to make it recognizable to the audiences that grant deference. For knowledge occupations, recognition has long depended partly on artifacts of skilled labor, which audiences read as evidence of competence. Generative AI (GenAI) makes plausible versions of such artifacts cheap to produce, shifting the burden of proof from the output to the process behind it. Drawing on 120 interviews from 2023 and 2025 with software engineers, UX designers, and journalists, we examine how occupational members respond when artifacts become less reliable signals of expertise. Participants in all three occupations described GenAI as reaching the same point: artifact production. Because artifacts had served as evidence differently in each occupation, members emphasized distinct modes of credentialing to defend their authority. Software engineers emphasized technical credentialing, relocating expertise to verifying and owning AI-assisted work; UX designers emphasized interpretive credentialing, staking claims on problem framing and evaluative judgment; journalists emphasized moral credentialing, grounding claims in public accountability. These are emphases rather than exclusive types. Members tied accountability to the contribution they claimed: who can audit (engineers), justify (designers), or publicly defend (journalists) the work. They saw these claims as provisional, holding only while audiences found the expertise legible. We theorize occupational credentialing as the evidentiary work through which members seek to sustain authority under technological disruption. We argue that an occupation's vulnerability to AI depends on how much its standing rests on artifacts AI can imitate, not only on which tasks AI can perform.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "genai",
+        "generative ai",
+        "occupation",
+        "occupations"
+      ]
+    },
+    {
+      "title": "A bibliometric and scientific mapping analysis of generative AI, content source, and transparency in hospitality services",
+      "url": "https://doi.org/10.18282/hrms260049",
+      "source": "openalex",
+      "published": "2026-12-14",
+      "authors": "Duong Bao Trung, Huu Truc Phuong Huynh, Nguyễn Thanh Tâm Nguyễn Thanh Tâm",
+      "abstract": "The advancement of artificial intelligence (AI), particularly generative AI (GenAI), is transforming hospitality services and marketing communication. However, research on AI-generated content, disclosure practices, and consumer responses remains fragmented. This study examines the intellectual structure, thematic evolution, and emerging research directions of AI-enabled hospitality through a bibliometric and science mapping analysis of 207 peer-reviewed publications retrieved from Scopus between 2010 and 2025. Using R-Bibliometrix and Biblioshiny, the analysis incorporates performance analysis, co-citation networks, keyword co-occurrence, thematic mapping, and temporal trend analysis. The findings reveal three evolutionary stages, with scholarly interest accelerating substantially after 2023. Four thematic clusters emerge: AI disclosure and consumer psychological responses; workforce empowerment and organizational innovation; hybrid service ecosystems and human-centric value co-creation; and AI governance, ethics, and transparency. Synthesizing these themes, the study proposes a conceptual framework linking content source and AI disclosure to consumer psychological mechanisms and behavioral outcomes. A future research agenda is developed using the theory, context, methodology, and outcomes (TCMO) framework. This study advances hospitality research by integrating fragmented knowledge and identifying priorities for future investigation. The findings also inform hospitality practitioners seeking to balance AI-driven innovation, transparency, and customer relationship management.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "genai",
+        "generative ai",
+        "workforce"
+      ]
+    },
+    {
+      "title": "Social differences in AI use and preferences for human oversight",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1945928",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Jie Wang",
+      "abstract": "Generative artificial intelligence (AI) is spreading unevenly, but it is not clear whether the people who use it are also the people who want to keep decisions in human hands. We set three responses side by side—large language model (LLM) use at work, concern about job cuts, and preference for human final decision authority—and ask how each varies with social position. In the 2024 Ada Lovelace–Turing survey of the United Kingdom (UK) (3,513 respondents), 26.0% of paid workers used an LLM for routine tasks and 43.0% were concerned about job cuts. Education divided use and authority preference but not job-cut concern: lower-qualified respondents had lower odds of work use (OR 0.42) and were 10.84 percentage points more likely (95% CI 5.11–16.57) to want humans to make final decisions. This gap widened between 2022 and 2024; among respondents with no qualifications, preference for human final decisions rose from 46.5% to 63.6%. Across 32 countries, job-change expectations tracked both improvement (r = 0.93) and replacement (r = 0.84) expectations, while nervousness was unrelated to either. In Organisation for Economic Co-operation and Development (OECD) workplace data, finance led manufacturing on AI adoption, visibility and training. Use, concern and decision authority follow different social lines and should be measured separately in digital-inequality research.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "artificial intelligence",
+        "job",
+        "large language model",
+        "llm",
+        "workers"
+      ]
+    },
+    {
+      "title": "YOUTH FUTURE STRATEGIES IN THE AGE OF ARTIFICIAL INTELLIGENCE: NEW OPPORTUNITIES, THREATS AND DEVELOPMENT PROSPECTS",
+      "url": "https://doi.org/10.5281/zenodo.25082645",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Dilmurodjon Shermuxammad o'g'li Sharobiddinov, Mo'monjonov Muxammadali No'monjon o'g'li",
+      "abstract": "The article examines how young people can shape their professional and educational future strategies in the age of artificial intelligence (AI). The study aims to identify the opportunities and threats AI creates for youth and to substantiate development directions suited to Uzbekistan. It applies a systematic review of international reports and empirical studies, content analysis, comparative legal analysis and an opportunities–threats analysis. The findings show that by 2030, 170 million new jobs are expected to be created and 92 million displaced. AI raises productivity by 15% on average and benefits less experienced workers most, yet in highly AI-exposed occupations employment of workers aged 22–25 has fallen by 16% in relative terms. In education, unrestricted AI use reduced students' independent performance by 17%. As young people make up 25.7% of Uzbekistan's population, the issue is of strategic importance. The study substantiates a \"first-rung paradox\": AI helps young people most, yet also makes it harder for them to enter the labour market. It proposes supplementing Presidential Resolution PQ-358 with indicators of youth AI literacy and entry-level jobs, introducing rules for AI use in education, and encouraging internships and dual education.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "entry-level",
+        "jobs",
+        "labour market",
+        "occupations",
+        "productivity",
+        "workers"
+      ]
+    },
+    {
+      "title": "FROM AI LITERACY TO INCLUSIVE WORKFORCE DEVELOPMENT: A POLICY-TO-PRACTICE FRAMEWORK FOR YOUTH, EMPLOYEES AND ORGANISATIONS",
+      "url": "https://doi.org/10.5281/zenodo.25089321",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Veranika Khlud, Aziza Makhmudova, Нурсулув Туганбекова",
+      "abstract": "Artificial intelligence (AI) is changing the relationship between general education, occupational expertise and workplace learning. Public institutions have developed increasingly detailed competence frameworks, yet specifying desirable competences does not explain how people acquire and apply them under unequal organisational conditions. This conceptual article examines how European and international frameworks can inform inclusive workforce development across the transition from education to employment and changes within existing employment. It combines a structured comparative analysis of ten official document families available by 9 November 2026 with theoretical synthesis concerning AI literacy, training transfer, appropriate reliance on automation and work design. The analysis distinguishes binding obligations, educational reference frameworks, strategic commitments and analytical evidence. Six interconnected competence domains are identified, while their depth and assessment are shown to depend on tasks, professional responsibility and prior preparation. The proposed framework explains translation through task diagnosis, contextualised learning and opportunities for application, with professional knowledge and organisational conditions shaping responsible performance. Five propositions address task alignment, complementarity, learning opportunities, preservation of independent competence and distributional effects. The contribution is a conditional account of workforce development that separates assisted performance from learning and evaluates inclusion across access, participation, application and progression. For employers, the framework directs attention to protected learning time, accessible provision, meaningful authority to challenge AI outputs and assessment beyond course completion. The propositions remain untested and establish an agenda for longitudinal and comparative research.",
+      "score": 12,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "workforce"
+      ]
+    },
+    {
+      "title": "The Impact of Automation and Artificial Intelligence Adoption on the Competency Shift of Service Sector Workers: The Mediating Role of Training Readiness",
+      "url": "https://doi.org/10.70716/ecoma.v4i4.900",
+      "source": "openalex",
+      "published": "2026-12-14",
+      "authors": "Olfin Ishak, Yakup, Firman Dera, Moh. Rolli Paramata, Ahiar Biongan",
+      "abstract": "Automation and artificial intelligence (AI) are reshaping the skills employers seek, but evidence largely comes from high-income economies and typically examines only the direct link between technology and competency, leaving the intervening mechanism unexplained. Focusing on service employees in Gorontalo City and adjoining parts of Gorontalo Regency, Indonesia, this study examines how automation and AI adoption relate to competency shift and whether part of that relationship runs through training readiness. Using an explanatory quantitative approach, data were collected from 120 purposively selected workers who work with automated or AI-based systems and analyzed using partial least squares structural equation modeling (PLS-SEM) in SmartPLS 4. Bootstrapping (5,000 subsamples) indicated positive associations of automation (β = 0.389) and AI adoption (β = 0.323) with competency shift. The two technology variables were positively related to training readiness (β = 0.345 and β = 0.483), and training readiness was positively related to competency shift (β = 0.333); all paths were significant (p < 0.05). Both indirect effects were significant (β = 0.115 and β = 0.161), indicating complementary partial mediation. Training readiness and competency shift returned R² values of 52.4% and 79.1%, respectively, although out-of-sample predictive power was low and discriminant validity between them was only marginal. As the design is cross-sectional and perception-based, these are associations, not causal effects. The pattern implies that how far workers see their competencies changing depends partly on how ready they feel for training, supporting training programs as a core policy tool.",
+      "score": 11,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "artificial intelligence",
+        "workers"
+      ]
+    },
+    {
+      "title": "Project AI Balance: Preserving Capitalism and Economic Stability in the Age of Artificial Intelligence",
+      "url": "https://doi.org/10.5281/zenodo.25131176",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "B. F. CLANTON",
+      "abstract": "Project AI Balance is an independent economic research initiative exploring how technological advancement can contribute to business profitability, workforce prosperity and long-term economic stability while preserving capitalism and free enterprise. This working paper introduces the Payroll-to-Profit Ratio (PPR), a proposed economic framework designed to encourage productivity, technological innovation and capital investment while maintaining meaningful human economic participation and consumer purchasing power. The framework considers industry-specific and business-size adjustments, qualifying labor compensation, subcontracted labor, investment credits, profit sharing and appropriate exemptions. The proposal is guided by five principal objectives: Preserve capitalism. Embrace artificial intelligence. Protect workforce prosperity. Protect economic stability. Restore generational confidence. This paper presents a conceptual framework for independent research, economic modeling, constructive criticism and further development. It is not a finalized legislative proposal or a proven economic solution. Project AI Balance was founded and conceptualized by B. F. Clanton, with artificial intelligence assisting in research, analysis, editorial development and presentation.",
+      "score": 11,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "productivity",
+        "workforce"
+      ]
+    },
+    {
+      "title": "The Great Transformation",
+      "url": "https://doi.org/10.5281/zenodo.25168487",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Juan Diego Vicente Gabancho",
+      "abstract": "This book follows market and society in a single argument: treating labor, land and money as commodities produced for sale uproots the economy from common life and provokes a protective countermovement. It begins with the international system and the hundred years' peace, the order of balance of power, currency, liberal state and market that sustained a long peace among great powers and collapsed when its institutions ceased to fit, without trade producing peace by itself. It continues with habitation against improvement and economic systems, productive improvement that can destroy social place, custom and livelihood, and societies that embedded the economy in kinship, religion and politics. It reaches the market pattern and fictitious commodities, the market that passes from an occasional place of exchange to a system claiming to regulate itself by prices alone, treating as commodities three things that are not: labor, which is human activity; land, which is nature and territory; and money, which is purchasing power created by institutions — today also data, attention, carbon and computing. It crosses to Speenhamland, pauperism and utopia, the subsidy that topped up wages and at the same time allowed employers to pay less, and its abolition in the name of a free labor market: design decides the effect. It moves to political economy and the discovery of society, hunger, population and wages thought of as natural laws that discover \"society\" as a governable object. And it reaches the liberal creed and class interest, freedom of contract, sound money and free trade defended by interests that gained from them and attacked by those who paid their cost. It continues with market and man, the person exposed to unemployment, to wages that do not suffice and to forced migration when their labor is bought and sold, and the response in labor legislation, unions, insurance and services. It follows with market, nature and productive organization, land turned into rent and raw material and the firm exposed to deflation and bankruptcy when money grows scarce. It reaches impaired self-regulation and disruptive strains, the free price that destroys livelihood, nature and firms and rigid protection that prevents adjustment. And it closes the route with popular government and freedom in a complex society, democracy voting for protection against the market demanding adjustment, and a freedom that cannot be only absence of interference. The last two chapters enter the present: market, platform and AI, and what remains. Each chapter opens where the previous one closed: no price is understood apart from its protection. The ambition is simple: that whoever reads, buys, sells, governs or consults a machine distinguish what is left to price, what is protected from price, who decides that boundary and who can correct the arrangement when the person, the community or the nature that was not in the deal answer something else. That double movement operates today at record scale and with protection incomplete. World trade reached 33 trillion dollars in 2024, growing 3.3%, according to UN Trade and Development in December 2024, and between mid-October 2024 and mid-October 2025 new tariffs and measures affected imports worth 2.64 trillion dollars, 11.1% of the total, according to the World Trade Organization in December 2025: every tariff protects someone and makes things dearer for someone, and the boundary between price and protection is decided politically. Global debt reached 318 trillion dollars at the end of 2024, near 328% of world product, according to the Institute of International Finance on 25-02-2025, so who creates money and who pays the debt remains the question beneath every crisis. The countermovement covers only halfway: 52.4% of the world's population received at least one social protection benefit and 3,800 million people still had none, according to the International Labour Organization in September 2024. Land turned into raw material charges its bill in emissions of 57.7 gigatonnes in 2024, on a trajectory of 2.3 to 2.5 °C if climate pledges are met, according to the United Nations Environment Programme in 2025. And the new fictitious commodity concentrates: in 2024 United States institutions produced 40 notable artificial intelligence models, China's 15 and Europe's 3, according to Stanford's AI Index 2025, with platforms setting fee, order and visibility. In Peru, mining exports reached 47,701 million dollars in 2024, 63% of total sales to the world, according to the National Society of Mining, Petroleum and Energy in February 2025; with 70.9% informal employment in 2024 according to INEI, National Permanent Employment Survey, and monetary poverty of 27.6% in 2024 according to INEI in May 2025; households with internet, 58.3%, rural 21.7% against 78.7% in Lima (INEI, ENAHO III-2024). Price, labor, land, money, trade, firm, protection, state, democracy, platform and model are thus judged in each domain with their figure, source and date: what scarcity is rationed, who is left out and what protection accompanies. The last question is the one the whole argument prepares: if today record trade of 33 trillion coexists with tariffs on 2.64 trillion in imports, global debt reaches 318 trillion, 3.8 billion people have no social protection, emissions rise to 57.7 gigatonnes, notable models count 40 against 3 and Peru exports 63% in mining with 70.9% informality and 27.6% poverty, what is left to price, what is protected from price, who decides that boundary and who corrects the market, the state, the platform or the model when the person, the community or the nature that was not in the deal answer something else. It does not answer with a slogan: it leaves it posed with twelve chapters of evidence, asking about the boundary behind every price and about the voice that can contest it.",
+      "score": 10,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "labor market",
+        "unemployment",
+        "wages"
+      ]
+    },
+    {
+      "title": "Labor and Monopoly Capital",
+      "url": "https://doi.org/10.5281/zenodo.25168099",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Juan Diego Vicente Gabancho",
+      "abstract": "This book follows work through a single argument: whoever buys labor power seeks to control the process by separating conception from execution, dividing the task, measuring time and cheapening skill, and whoever works disputes that control with body, knowledge, organization and exit. It begins with work and labor power, because what is sold is not work already done but the capacity to work for a time, and turning that capacity into effective work at the pace, quality and cost sought is the permanent problem of the buyer. It continues with the origins of management and the division of labor, the coordination born of gathering hands under one roof and the fragmentation of the craft into simple operations that cheapen each pair of hands. It reaches scientific management, the knowledge of the craft collected, timed and broken into movements that returns as instruction, today collected by the screen log, the optimized route, the recorded call, the customer rating and the model trained on the work of millions. It crosses to the habituation of the worker, the discipline of the clock and the sale of time that no one is born with and that school, family, wages and unemployment teach. It passes to the scientific-technical revolution and the machine, science organized as a force of production and the machine that takes over part of the knowledge and control, able to free time or intensify work depending on who owns it and what it is used for. And it reaches the distribution of labor and surplus, workers redistributed among branches and occupations while the work done beyond what is needed to reproduce labor power finances accumulation and decides who collects the rise in productivity. It continues with the corporation, the universal market and the state, the large firm that organizes production, sales and finance, the market that also sells care, food, leisure and attention, and the state that sustains the whole with infrastructure, education, spending and order. It follows with clerical workers, services and trade, the mechanized and fragmented office and dealings with people subjected to scripts, times, targets and low wages. It reaches the working class, the reserve and the middle layers, the employed negotiating their security against the availability of the unemployed, informal workers, migrants and unpaid caregivers, and supervisors, technicians and professionals also measured and subcontracted. And it closes the route with productive and unproductive labor and skill, the distinction that ranks no one's dignity and the average dexterity that can fall even as titles grow if the process separates knowledge from execution. The last two chapters enter the present: work, platform and AI, and what remains. Each chapter opens where the previous one closed: no job is understood apart from its control. The ambition is simple: that whoever reads, employs, hires through an app or consults a machine distinguish who designs the task, who measures the time, who keeps the productivity and who can correct the arrangement when the worker who was not in the contract answers something else. But the ground has moved. The mechanisms survive: labor power declaring how much time and risk it delivers and for how much income and protection, division declaring who designed it, measurement declaring who disputes it, machine declaring who owns it, surplus declaring who collects the productivity, corporation declaring whom it employs and whom it merely organizes, reserve declaring who presses on whose wage, skill declaring what knowledge and control remain with the worker, platform declaring who sets rate, assignment and deactivation, and model declaring what tasks it does, which it augments and whose work it learned from. Control no longer always wears a foreman and a stopwatch; it also wears a per-task contract, a rating, a dynamic rate, deactivation and a generated answer. World work did not formalize as the last century promised: more than 2 billion people, 57.8% of the employed, were in informal employment in 2024, and labor's share of world income fell from 53.0% in 2014 to 52.4% in 2024 while output per worker rose 17.9%, according to the International Labour Organization in May 2025. The new machine exposes without automatically dismissing: almost one in four workers was in occupations with some exposure to generative AI and only 3.3% of employment in the highest-exposure category, with 34% exposure in high-income countries against 11% in low-income countries, according to the same organization in May 2025; and in measured use, 57% of interactions showed augmentation patterns and 43% automation, with about 36% of occupations using AI in at least a quarter of their tasks and only 4% in three quarters or more, according to Anthropic in February 2025. The platform organizes without always employing: online platform work was estimated at between 154 and 435 million people, between 4.4% and 12.5% of the world labor force, according to the World Bank in 2023. In Peru, 70.9% of the employed population had informal employment in 2024, with 94.5% in rural areas and 65.4% in urban areas, according to INEI, the Permanent National Employment Survey; and some 475,000 active providers worked on mobility and delivery platforms in 2025, with median net hourly income of S/ 9.0 for drivers and S/ 8.2 for couriers against a minimum hourly wage of S/ 5.4, according to the Peruvian Institute of Economics in September 2026; households with internet, 58.3%, rural 21.7% against 78.7% in Lima (INEI, ENAHO III-2024). That is why this book follows the whole argument with the later facts: where the mechanism holds, it is stated as fact; where the setting belonged to its time, it is told as setting; and where it states how things stand today, the figure carries its source and date, domain by domain. The last question is the one the whole argument prepares: if today more than 2 billion work informally, labor's share of income fell while output per worker rose, one in four jobs is exposed to generative AI but only 3.3% in the highest exposure, the platform organizes between 154 and 435 million people without always employing them and Peru works informally at 70.9% with 475,000 providers on apps, who designs the task, who measures the time, who keeps the productivity and who corrects the firm, the platform or the model when the worker who was not in the contract answers something else. It does not answer with a slogan: it leaves it posed with twelve chapters of evidence, asking after the control behind each contract and the voice that can dispute it.",
+      "score": 10,
+      "matched_terms": [
+        "ai",
+        "employment",
+        "generative ai",
+        "job",
+        "jobs",
+        "occupations",
+        "productivity",
+        "unemployment",
+        "wage",
+        "wages",
+        "worker",
+        "workers"
+      ]
+    },
+    {
+      "title": "How Will the Distribution of Wealth Change in the Age of AI? — Changes in Cost Structure in Profit Calculation and Distribution Decision-Making Authority —",
+      "url": "https://doi.org/10.5281/zenodo.25076356",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "K. Tsuchiya",
+      "abstract": "This research note is an English translation of the Japanese original published on Zenodo: https://doi.org/10.5281/zenodo.25076086 This research note examines changes in the distribution of wealth associated with the introduction of artificial intelligence (AI) from the perspectives of cost structure in profit calculation and distribution decision-making authority. When AI replaces part of the work previously performed by humans, a portion of the expenses recorded as employee wages may be replaced by AI usage fees and related outsourcing expenses. Using the profit calculation formula and a hypothetical case, this note demonstrates that the recipients of wealth distribution may change through changes in cost structure even when revenue and profit remain unchanged. Furthermore, it argues that such changes are not uniquely determined by AI technology itself but also depend on the exercise of distribution decision-making authority within organizations. Accordingly, understanding the distribution of wealth in the age of AI requires attention not only to changes in productivity and profit but also to changes in cost structure and the recipients of distribution.",
+      "score": 10,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "productivity",
+        "wages"
+      ]
+    },
+    {
+      "title": "Who Handles the Next Case? AI Delegation, Service Quality, and the Labor Needed for Firm Growth",
+      "url": "https://doi.org/10.5281/zenodo.25088062",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Andrés Iñigo Tenajo Gaueca",
+      "abstract": "A firm that delegates routine claims to an AI system changes who can act on its behalf. Whether it also changes the labor required for growth depends on what happens after the first response. This paper develops a two-regime model in which employees either approve each decision or supervise a system authorized to execute eligible decisions. Labor is measured in paid team hours per resolution that meets a common standard after a fixed follow-up window. The model yields three thresholds. Exceptional review and failed resolutions determine whether delegation saves operating hours per verified unit. The variable cost saving and fixed implementation cost determine the volume at which delegation pays. Demand expansion determines whether total operating hours rise despite a unit saving. Field studies of assistance and delegated service illuminate different parts of this mechanism. A descriptive extract from the US Business Trends and Outlook Survey places business-function use at 24.6 percent for November 2-15, 2026, but the survey does not record authority over individual decisions. Evidence on vacancies and early-career employment makes hiring a plausible adjustment margin while leaving its causal connection to delegation open. The distributional extension traces wage bills, supplier payments and changes in firms’ shares of value added. It identifies conditions under which employment and wages can grow alongside a declining labor share. JEL classification. J23, J24, L23, O33.",
+      "score": 10,
+      "matched_terms": [
+        "ai",
+        "early-career",
+        "employment",
+        "hiring",
+        "labor share",
+        "wage",
+        "wages"
+      ]
+    },
+    {
+      "title": "Wealth in the Age of Intelligence: The AI Exclusion Line and the Reordering of Global Economic Power",
+      "url": "https://doi.org/10.67037/epinova.pb.2026.081",
+      "source": "openalex",
+      "published": "2026-12-14",
+      "authors": "Shaoyuan Wu",
+      "abstract": "This policy brief examines how artificial intelligence may reshape wealth, economic opportunity, and global economic power. Introducing the AI Exclusion Line as an initial financial constraint rather than a deterministic threshold for social exclusion, it distinguishes AI affordability, effective capability, productive conversion, domestic value retention, and economic distribution. Drawing on a 195-country scope, GDP-per-capita observations for 187 countries in 2024 and 181 matched countries in 2025, and evidence on AI adoption, research, economic activity, and labor markets, the analysis identifies substantial structural differences. It finds that relative improvements in AI adoption can coexist with widening absolute gaps, while economic convergence and causal employment effects remain unproven. Comparing the United States and China and examining household-level affordability, the brief develops conditional pathways of catch-up, incumbent reinforcement, marginalization, and relative decline. It recommends policies that prioritize effective access, productive capability, domestic value creation, labor-market adaptation, and equitable development rather than subscription uptake alone.",
+      "score": 9,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "artificial intelligence",
+        "employment",
+        "labor markets"
+      ]
+    },
+    {
+      "title": "THE IMPACT OF ARTIFICIAL INTELLIGENCE TECHNOLOGIES ON THE NATIONAL ECONOMY AND PUBLIC GOVERNANCE SYSTEM: OPPORTUNITIES AND PROSPECTS",
+      "url": "https://doi.org/10.70413/zdift-v05-i38-a13837",
+      "source": "openalex-employment",
+      "published": "2026-12-14",
+      "authors": "Mohinur Doniyor qizi Sultonova",
+      "abstract": "This article examines the impact of artificial intelligence (AI) technologies on the national economy and the public governance system, with particular attention to the conditions of Uzbekistan. The study analyses how AI raises labour productivity, transforms the structure of employment, reduces transaction costs and improves the quality of management decisions in both the private and public sectors. Based on a review of international scientific literature and national strategic documents, the main opportunities, risks and institutional preconditions for AI adoption are identified. The article proposes directions for building a data infrastructure, developing human capital, forming a regulatory framework and introducing AI into public services, which together can strengthen the competitiveness of the national economy.",
+      "score": 9,
+      "matched_terms": [
+        "ai",
+        "ai adoption",
+        "artificial intelligence",
+        "employment",
+        "productivity"
+      ]
+    },
+    {
+      "title": "The Paradigm Shift of Freedom and Ethics ー The Recursive Reproduction of Domination in the Civilization of Emancipation, the Ontological Self-Transcendence of Exchange and the Balance of Power, and the Integration of Generative-Resonance Non-Domination, Freedom, and Ethics",
+      "url": "https://doi.org/10.5281/zenodo.25123391",
+      "source": "openalex-employment",
+      "published": "2026-12-12",
+      "authors": "Kazunori Ohumi",
+      "abstract": "1. Short Description This paper investigates why historical processes of emancipation may reproduce domination despite their genuine achievements in expanding human freedom. Through Generative-Resonance Theory and Universal Phase Crystallization Theory (UPCT), it identifies existential dependence upon crystallized structures (\\(E=S\\)) as a possible structural condition underlying this paradox. The study introduces the Dilemma of Relinquishing Domination and reconstructs freedom, ethics, equality, and justice through the generative-resonance ontology (\\(E=\\Phi R\\)). It proposes bidirectional non-domination, distributed dependence, and institutional support as foundations of civilizational transformation. In the age of artificial intelligence, emancipation must extend from freedom from being dominated toward freedom from the structural necessity to dominate. 2. Extended Description Human civilization has developed through successive attempts to achieve emancipation from natural vulnerability, religious authority, political absolutism, economic exploitation, and gender discrimination. Nevertheless, the expansion of rights, resources, capacities, and political power has sometimes coexisted with renewed asymmetries, dependency, and domination. This paper investigates these phenomena through Generative-Resonance Theory and Universal Phase Crystallization Theory (UPCT), proposing the \\(E=S\\) ontology as a cross-domain interpretive framework for understanding the recursive reproduction of domination. When crystallized structures become existential guarantees rather than supporting conditions, their preservation may acquire priority over living becoming itself. The study introduces the Ontological Paradox of Freedom, the Internal Differentiation Paradox of Emancipation, and the Dilemma of Relinquishing Domination. These concepts explain how domination may be sustained not only by the pursuit of superiority but also by the fear of becoming dominated. Exchange, reciprocal compensation, bargaining, and power balancing are consequently reconsidered as indispensable yet ontologically limited mechanisms of social coordination. Drawing upon liberalism, Hegelian recognition theory, Marxian alienation, republican non-domination, relational autonomy, care ethics, the capability approach, and theories of exchange and power dependence, the paper develops an alternative ontological framework: \\[ E=\\Phi R, \\] where \\(\\Phi\\) denotes generative potentiality and \\(R\\) denotes relational resonance. Freedom is reconstructed as the non-dominating openness of living becoming, while ethics is understood as relational responsibility for sustaining that openness. Equality concerns the non-hierarchical legitimacy of generative participation, and justice concerns the institutional conditions protecting such participation. The framework introduces complementary principles of bidirectional non-domination, non-displacement of emancipation burdens, distributed dependence, and institutional revisability. The AI revolution provides a critical context for this transformation. Functional superiority and technological optimization do not independently establish political legitimacy or generative freedom. Ultimately, the study proposes a civilizational transition from existence secured through possession, exchange, and competing powers toward existence supported through non-dominating interdependence, while preserving historical emancipatory achievements and essential institutional safeguards. 3. Highlights Identifies the recursive reproduction of domination as an unresolved ontological problem within the civilization of emancipation. Introduces the Ontological Paradox of Freedom, explaining how structures originally developed to support freedom may become foundations of existential subordination. Reconstructs Hegel's master–slave dialectic through the distinction between the redistribution of power and the transformation of its ontological function. Develops the Internal Differentiation Paradox of Emancipation through comparative examinations of political, labor, and gender emancipation. Introduces the Dilemma of Relinquishing Domination, identifying defensive rationality as a possible mechanism sustaining domination. Extends the philosophical understanding of freedom from freedom from being dominated to freedom from the necessity to dominate. Repositions exchange, reciprocal compensation, bargaining, and power balancing as supporting mechanisms rather than ultimate foundations of social existence. Establishes bidirectional non-domination, distributed dependence, and non-displacement of emancipation burdens as complementary ethical and institutional principles. Integrates freedom, ethics, equality, justice, responsibility, and stability within Generative-Resonance Ontology (\\(E=\\Phi R\\)). Develops an institutional framework applicable to economics, corporations, education, healthcare, care, politics, science, technology, and artificial intelligence. Distinguishes AI-enabled functional emancipation from ontological emancipation and AI-governed civilization from generative-resonance AI-supported civilization. Establishes a self-critical theoretical framework that must remain open to contestation, empirical investigation, and reconstruction, including protection against its own Hyper-S crystallization. 4. Concise Summary of Each Part Part I. Introduction: Why Do Human Beings Accept Domination While Pursuing Freedom? Part I introduces the civilizational paradox that human attempts to achieve freedom may simultaneously reproduce relations of domination. It distinguishes the necessity of stable supporting conditions from their absolutization as existential guarantees and examines why actors may retain dominating power to protect themselves against potential domination. The research objectives and interdisciplinary methodology are established within Generative-Resonance Theory and UPCT. The central thesis is that interdependence does not fundamentally contradict human freedom; rather, freedom is undermined when interdependence is transformed into domination. Part II. Philosophical Foundations of Freedom, Domination, and Ethics Part II examines the philosophical foundations of freedom and domination through liberalism, Hegelian recognition theory, Marxian alienation, Simmel's monetary theory, Weberian rationalization, Fromm's social psychology, republicanism, relational autonomy, care ethics, and the capability approach. Contributions from Mauss, Polanyi, and Whitehead further establish the relational and process-oriented dimensions of the framework. Rather than reducing these traditions to the \\(E=S\\) ontology, the study integrates their insights while distinguishing changes in the distribution of power from transformations in the ontological necessity of power. Part III. The Ontological Self-Transcendence of the Civilization of Emancipation Part III investigates political emancipation from absolutism, labor emancipation from capitalist authority, and women's emancipation from gender discrimination. It introduces the Internal Differentiation Paradox of Emancipation, through which genuine emancipatory achievements may coexist with persistent or newly configured inequalities. The recursive reproduction of domination is examined as a conditional theoretical mechanism under the \\(E=S\\) ontology. The Principle of Non-Displacement of Emancipation Burdens establishes that one group's freedom should not depend upon the avoidable and persistent restriction of another group's generative participation. Part IV. Subordination to Stable Existential Foundations and the Ontology of Capitalization Part IV distinguishes conditions of existential support from crystallized structures absolutized as guarantees of existence. It examines the capitalization of humanity, matter, money, information, and time, identifying the possible inversion between supporting means and existential ends. The search for stability may generate fear of loss, self-subordination, and Hyper-S crystallization when the preservation of capital, knowledge, recognition, authority, or institutions supersedes living becoming. The analysis demonstrates how the objects of existential dependence may change while the underlying mechanism of existential subordination persists. Part V. Reconstructing Freedom and Domination through Generative-Resonance Ontology Part V establishes the theoretical distinction between \\(E=S\\) and \\(E=\\Phi R\\), defining existence, generative potentiality, relational resonance, crystallized structures, and relational reactivation. Crystallization is recognized as an indispensable civilizational achievement whose generative significance depends upon its relational utilization. The generative-resonance cycle distinguishes continued becoming from Hyper-S accumulation detached from its supporting purposes. The conceptual divergence between increasing \\(S\\) and declining \\(\\Phi R\\) clarifies how accumulated achievements may coexist with diminished freedom. Importantly, generative resonance is not presented as a measure of human dignity. Part VI. Asymmetrical Interdependence and the Emergence of Domination Part VI examines dependence as a fundamental condition of human existence and distinguishes asymmetry from subordination and domination. Extending Emerson's power-dependence theory, it introduces a heuristic model relating domination risk to resource indispensability, concentrated control, uncontrolled authority, effective contestation, and available alternatives. The analysis differentiates the intensity of dependence from the quality of relational resonance. Freedom therefore requires neither complete independence nor identical capacities, but relational and institutional conditions through which asymmetrical interdependence supports gener",
+      "score": 9,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "displacement"
+      ]
+    },
+    {
+      "title": "Institutional hedging: youth career choices and existential anxiety in the age of AI",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1920922",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Yuanyuan Zhou, Rong Zhou, Shuhao Liu",
+      "abstract": "The rapid advancement of generative AI is reshaping labor markets and intensifying the surge in public sector career pursuits among Chinese youth. Drawing on 40 narrative interviews (25 aspirants, 15 non-aspirants), this study examines how AI-related anxiety shapes career choices through a Social Cognitive Career Theory (SCCT) perspective. We identify how AI anxiety—as a novel career-specific stressor—interacts with self-efficacy and outcome expectations to shape the pursuit of public sector jobs. Our analysis reveals distinct narrative pathways: four types among aspirants and three among non-aspirants. Hypothetical narratives from the interviews reveal that 72% of aspirants (18 of 25) stated they would not have chosen this path without AI. We introduce “institutional hedging”—defined as a strategic behavior where individuals enter the public sector to restore “existential security” eroded by technological disruption—offering a micro-psychological mechanism linking macro-technological change to individual career decision-making.",
+      "score": 8,
+      "matched_terms": [
+        "ai",
+        "generative ai",
+        "jobs",
+        "labor markets"
+      ]
+    },
+    {
+      "title": "The Systems That Pay, Treat, and Govern: The December 2026 Cyber Attack Wave Against American Infrastructure",
+      "url": "https://doi.org/10.5281/zenodo.25165534",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Jones Leroy Arthur",
+      "abstract": "Between September 1 and December 13, 2026, a series of intrusions, precautionary shutdowns, and fraud surges was disclosed or reported across the systems Americans depend on to be paid, treated, and governed. Intruders reached systems inside the Central Intelligence Agency, the Federal Bureau of Investigation, the Treasury Department's financial-crimes unit, the State Department's overseas payment system, and the Department of Agriculture's farmer-payment tools; two further reported intrusions — into U.S. Cyber Command's internal networks and the Air Force's flagship cloud platform — rest on anonymous sources and had not been confirmed on the record as of December 13. In December, a separate wave hit the unemployment insurance systems of at least 17 states in six days, forced seven or more states to pull their benefit portals offline, led Maryland to become the first state to declare a state of emergency in response to this wave, and prompted the Social Security Administration to cut its computer connections to state unemployment systems. In the same week, a payments vendor connecting banks to the Federal Reserve went dark, a state-payroll vendor shut down payroll systems in at least seven states, a suspected attack on vendor Vimo took nine state health-insurance marketplaces offline at the peak of open enrollment, and HashiCorp suspended its hosted Terraform service after intruders drained credentials from its build pipeline. Reporting published December 11 documented an AI-framework campaign that planted backdoors on at least 81 government web servers in under thirteen hours — the first incident in this wave where AI involvement is documented in the attacker's own exposed logs — with analyst confidence varying — rather than inferred from speed. The same week brought a ransomware attack on a vendor to New York City's employee retirement system, serving some 430,000 members, and a precautionary shutdown of the Los Angeles Department of Water and Power's customer portal after attempted malicious activity. This working paper synthesizes public reporting, official orders, and regulatory filings into a single dated record. Every load-bearing claim carries one of four evidence labels — [On-record], [Corroborated], [Officially asserted], [Single-source / claimed] — separating what is established from what is reported, asserted, or merely claimed. It examines the claim, made by officials including in Maryland's emergency order, that artificial intelligence powered these attacks, and separates evidenced AI involvement from asserted AI involvement. A closing section examines the FCC's November 25, 2026 authorization of SpaceX's million-satellite Starmind orbital data-center constellation and what this record implies for defending compute that no one can physically reach. Snapshot date: December 12, 2026, updated December 13, 2026 (Eastern); incidents reported by that cutoff are included. This is a secondary-synthesis working paper, not original empirical research. Several investigations described were still open at the snapshot date; later findings will falsify parts of this version, and a revised version should supersede it.",
+      "score": 7,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "unemployment"
+      ]
+    },
+    {
+      "title": "AI-Driven Immigration Decision Support System",
+      "url": "https://doi.org/10.51244/ijrsi.2026.1311000235",
+      "source": "openalex-employment",
+      "published": "2026-12-11",
+      "authors": "Abhishek T D, Afreed Ahmed, Ashok Gowda S P, Keerthana G, Senthil Kumar V",
+      "abstract": "The rapid expansion of global skilled labour migration has substantially heightened the administrative burden on immigration departments, leading to severe application processing backlogs and prolonged uncertainty for prospective applicants. Evaluating employment visa eligibility involves synthesizing multi-dimensional attributes, including formal educational qualifications, skilled work experience, official language benchmarks, valid job offers, statutory financial reserves, and prior immigration compliance history. Conventional assessment approaches rely predominantly on manual case-by-case reviews and rigid point-based checklists, which suffer from operational inefficiencies, subjective discrepancies, and an inability to model non-linear trade-offs among interdependent applicant criteria. Furthermore, existing automated predictive solutions frequently function as opaque black boxes, delivering binary approval or refusal decisions without providing actionable explanations or risk-mitigation guidance. To resolve these challenges, this paper presents an AI-Driven Immigration Decision Support System designed to analyze employment visa applicant profiles, accurately estimate approval probabilities, and generate transparent, interpretable risk assessments. The proposed architecture integrates automated data collection, rigorous Pydantic schema validation, domain-specific feature engineering, supervised machine learning classification, SHAP-based local and global explainability, and country-tailored recommendation pipelines within a unified, interactive web platform. Four statutory and financial indicators are engineered to capture policy-driven nuances: a settlement funds adequacy indicator benchmarked against official Canadian Low-Income Cut-Off (LICO) thresholds, a continuous financial strength index, a debt-to-income ratio, and a relevant experience proportion. Among four evaluated candidate classification models—Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting—a regularized Logistic Regression pipeline is selected as the production classifier, achieving an accuracy of 0.9042, an ROC-AUC score of 0.9651, a precision of 0.9120, a recall of 0.8950, and an F1-score of 0.9034 on a held-out test split of 1,200 structured applicant records. Predictions are stratified into Low (≥75%), Medium (50%–75%), and High (<50%) risk categories, while SHAP LinearExplainer isolates the top positive and negative feature contributions in log-odds space. The platform is implemented with a Python FastAPI backend, SQLite database persistence, and a modern web dashboard supporting Canadian employment profiles alongside preliminary rule mappings for Australia, the United Kingdom, and Germany. The resulting system demonstrates robust, interpretable, and reproducible performance for preliminary pre-screening and applicant self-assessment; however, its statistical estimates serve strictly as decision support and do not replace official immigration determinations.",
+      "score": 7,
+      "matched_terms": [
+        "ai",
+        "employment",
+        "job"
+      ]
+    },
+    {
+      "title": "Structural Macroeconomics with AI Agents",
+      "url": "https://arxiv.org/abs/2612.14106v1",
+      "source": "arxiv",
+      "published": "2026-12-08",
+      "authors": "Antonio Coppola, Andreas Schaab",
+      "abstract": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an AI agent. We benchmark the resulting estimation against the model's rational-expectations solution. Frontier language models match standard life-cycle and cross-sectional untargeted moments, while jointly reproducing a set of empirical consumption puzzles that the rational benchmark misses. These include the spending cliff at unemployment-benefit exhaustion, large marginal propensities to consume out of large windfalls, excess sensitivity to anticipated payments, source-dependence of consumption behavior, and widespread pre-retirement withdrawals from retirement accounts. We show that AI agents are able to match these empirical regularities simultaneously in a single calibrated economy disciplined only by static balance-sheet moments, with no parameters or prompts fit to any of the spending responses. We apply the model to evaluate counterfactual reforms to the design of social insurance, a setting where the rational model's poor empirical fit to the governing empirical moments limits its applicability.",
+      "score": 7,
+      "matched_terms": [
+        "ai",
+        "large language model",
+        "unemployment"
+      ]
+    },
+    {
+      "title": "Digital Leadership, Organizational Support, and Knowledge Sharing as Drivers of Innovative Work Behavior: The Moderating Role of Generative AI Literacy",
+      "url": "https://doi.org/10.59431/ijer.v6i4.1105",
+      "source": "openalex",
+      "published": "2026-12-28",
+      "authors": "Rais Rais",
+      "abstract": "Employee innovation in digital financial services depends on more than the technology that organizations deploy. This study examines how digital leadership, perceived organizational support, and knowledge-sharing behavior relate to innovative work behavior, and whether generative AI literacy treated as both a direct predictor and a boundary condition changes the strength of those relationships. Drawing on the ability–motivation–opportunity framework, social exchange and organizational support theory, the knowledge-based view, and the cognitive–affective processing system, a time-lagged, two-wave survey was administered to 477 knowledge workers in digital financial services organizations across Greater Jakarta. Predictors were measured first, and innovative work behavior was measured three to four weeks later. Data were analyzed using partial least squares structural equation modeling. Digital leadership, knowledge-sharing behavior, and generative AI literacy were positively related to innovative work behavior, whereas perceived organizational support showed no significant direct association. Generative AI literacy strengthened the relationships of digital leadership and perceived organizational support with innovative work behavior, but it did not change the role of knowledge sharing. The model explained about two-thirds of the variance in innovative work behavior and provided strong out-of-sample predictive power. Literacy, therefore, works as a selective conversion capability rather than a general amplifier. Organizations should pair leadership development and support systems with structured literacy programs covering output verification, data protection, and responsible use.",
+      "score": 6,
+      "matched_terms": [
+        "generative ai",
+        "workers"
+      ]
+    },
+    {
+      "title": "To Live Is Already to Have Value: Self-Worth and the Meaning of Life in the Age of AI",
+      "url": "https://doi.org/10.5281/zenodo.25155077",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Hiroyoshi Takaki",
+      "abstract": "This conceptual essay examines why changes in work caused by artificial intelligence can be experienced as threats to personal worth rather than merely as economic risks. When employment provides income, daily structure, social contact, recognition, and a sense of contribution, the disruption of work can feel like a disruption of the self. The essay distinguishes changes in the economic value of labor from changes in human worth. It traces how money, productivity, and achievement can shift from being means that support life into standards that judge whether life is worthwhile. Drawing on research in occupational psychology, self-determination, self-compassion, positive psychology, philosophy of leisure, and Japanese discussions of ikigai, the essay considers how people may loosen their dependence on external evaluation without abandoning responsibility or social reform. A central argument is that income security and existential security are related but distinct. Humane institutions are necessary, but personal worth should not depend on measurable output or a completed achievement. The essay concludes by distinguishing external definitions from inwardly experienced meaning. A life does not need to be optimized, justified, or successfully evaluated in order to be real. Before it is priced, ranked, or explained, it is already being lived. Note on AI Collaboration: For the paper, the author engaged Gemini for the literature research, Manus for structuring and writing the first draft, and Claude and Muse for critique and proofreading. The author takes full responsibility for the claims and content of both the main paper, and for verifying the references.",
+      "score": 6,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "productivity"
+      ]
+    },
+    {
+      "title": "Pondering the Future of Chemical Research Amid the Wider Adoption of Artificial Intelligence Technologies",
+      "url": "https://arxiv.org/abs/2612.19186v1",
+      "source": "arxiv",
+      "published": "2026-12-10",
+      "authors": "Daniil A. Boiko, Mikhail V. Polynski",
+      "abstract": "The rapid adoption of artificial intelligence and machine learning in chemistry coincides with mounting structural pressures on academic research, including funding constraints, talent competition, and changing attitudes toward scientific careers. In this Perspective, we argue that this combination of trends may reshape how and by whom chemical knowledge is produced, rather than simply increase research productivity. We discuss recent developments in the automation of experimentation and self-driving labs, ML-based modeling and digital twins, and the use of large language models for literature search, manuscript preparation, and review, and place them against the current financial and social pressures on universities. We outline these trends in the hope of softening the transition for the chemical research community and urging researchers, institutions, and funders to make their research ecosystems more resilient. Finally, we discuss possible shifts in the composition and structure of research groups and in the balance between universities, industry, and government laboratories, raising the central question: who will produce chemical knowledge in the research landscape changed by the wider adoption of artificial intelligence technologies?",
+      "score": 6,
+      "matched_terms": [
+        "artificial intelligence",
+        "large language models",
+        "productivity"
+      ]
+    },
+    {
+      "title": "The Practice of Management",
+      "url": "https://doi.org/10.5281/zenodo.25135839",
+      "source": "openalex-employment",
+      "published": "2026-12-12",
+      "authors": "Juan Diego Vicente Gabancho",
+      "abstract": "This book travels the whole enterprise in a single argument: to manage is to make resources productive, and a business exists to create a customer. It begins with that double root, because profit is a test and a condition of survival, not a purpose, and because marketing and innovation are the functions that create the future while everything else is cost. It continues with objectives in eight areas, since a single figure misdirects every decision it touches; it descends to producing by its own logic, because unique work, mass production and continuous process demand different organizations; and it enters objectives and self-control, where information replaces domination and every manager answers for a result they can see. It crosses who directs and who reviews, structure that follows the decision, and the whole person, because no organization chart sustains someone whom the work fragments. It reaches performance, pay and the front line, where job design decides whether responsibility is real or rhetoric; it gathers the craft in deciding and being a manager; and it closes in the present: the platform and artificial intelligence, and legitimacy and what remains. Each chapter opens where the previous one closed, because no function of the enterprise is understood apart from the whole that contains it. The ambition of this book is simple: that whoever runs an enterprise, large or of three people, can ask what customer it creates, what objectives it pursues and what people it makes capable, and answer with evidence. The enterprise that argument governs today is, in its typical form, the micro, small and medium enterprise, largely informal: three of every five workers in the world —more than two billion people in 2024, according to the ILO— work without the protection formal employment promises, and yet in each of them someone creates a customer, sets objectives and answers for people. On that base stands the platform between firms, which distributes customers, reputation and rules while employing almost no one and turns structure into a decision that crosses the boundary of the firm. Work is divided among office, home and screen, so the front line no longer coincides with a place; artificial intelligence enters management itself —it recommends, measures and watches— and forces a distinction between self-control through information and obedience to the metric; and women hold close to a third of the world's management positions, 30.5% in 2025 according to the ILO, without equality having arrived. Creating a customer, pursuing multiple objectives, deciding at the competent level, giving whole tasks and earning legitimacy through performance are played out today on that ground: a small or informal enterprise, a platform that sets the rules, a screen that distributes the work and a machine that proposes the decision. The last question is the one the whole argument prepares: if the enterprise is justified by the customer it creates and the people it makes capable, to whom does it answer when the platform decides and the machine recommends. This book does not answer it with a wish. It leaves it posed with the evidence of twelve chapters: in going on deciding with objectives, dissent and feedback, knowing that legitimacy is won or lost in every result.",
+      "score": 5,
+      "matched_terms": [
+        "artificial intelligence",
+        "employment",
+        "job",
+        "workers"
+      ]
+    },
+    {
+      "title": "FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma",
+      "url": "https://arxiv.org/abs/2612.18072v1",
+      "source": "arxiv",
+      "published": "2026-12-11",
+      "authors": "Wonseong Kim",
+      "abstract": "Sentiment models applied to FOMC minutes return one polarity per sentence, yet the same sentence can carry opposite signals for growth, employment, and inflation. Because FOMC language about real activity dominates, single-output models align mainly with growth and say little about the inflation side of the dual mandate. The measurement problem is therefore target specification, not model accuracy alone. We aim to make the policy target of each sentiment score explicit and measurable. To that end, we reformulate the task as aspect-conditioned classification: a single fine-tuned FinBERT model receives an aspect name and a sentence as a text pair and returns the sentiment of that sentence with respect to that aspect. The model is trained on a workbook of 10,500 sentence rows (9,581 unique FOMC sentences) labeled separately for growth, employment, and inflation, with label provenance (1,405 rows human-labeled; 9,095 rows LLM zero-shot) fully disclosed. On a sentence-grouped holdout set with a leakage guard, the model reaches 0.879 accuracy and 0.798 macro F1 across the three aspects. Applied to 2025-2026 FOMC minutes, the aspect-conditioned scores separate real-activity optimism from inflation concern and isolate the dilemma sentences on which a single aggregate label is least interpretable. The inflation aspect index tracks the Cleveland Fed inflation-expectations measure more closely than three widely used aggregate sentiment models. We release the model, the training workbook, the split manifest, and the full evaluation artifacts for public use.",
+      "score": 5,
+      "matched_terms": [
+        "employment",
+        "llm"
+      ]
+    },
+    {
+      "title": "Risk Society",
+      "url": "https://doi.org/10.5281/zenodo.25183003",
+      "source": "openalex-employment",
+      "published": "2026-12-14",
+      "authors": "Juan Diego Vicente Gabancho",
+      "abstract": "This book traces the risk society in a single argument: the same production that distributes wealth manufactures the dangers that must then be distributed, measured, insured and endured, so that harm no longer arrives as an accident from outside but as an effect of the process that enriches. It begins with the distribution of wealth and the distribution of risk, because radiation, toxics and climate cross borders and classes without equalizing them, since whoever has money buys distance, insurance, clean air and an exit, and whoever does not receives the danger in the body and in the territory. It continues with reflexive modernization, because industry, science and individualization produce through their successes the problems that force them to change, and seeing oneself in that mirror guarantees no wisdom: risk too is sold as management, brand and dashboard. It reaches knowledge, experts and ignorance, because modern danger is not always visible and exists in measurements, models and thresholds, so that whoever defines the limit defines the danger, even though that definition is now disputed by the platform, the affected person, the data journalist and the machine, without the dispute equalizing whoever has a laboratory and a lawyer with whoever has only the symptom. It crosses to individualization and inequality, because class and community lose force as destiny and each person must compose study, work, partnership and risk as a project of their own, while inequality remains and is lived as personal failure, published as blame besides when biography becomes a brand and credit becomes a score. It passes to gender, family and biography, because promised equality collides with the division of care and the family becomes a permanent negotiation over children, wages and time, sustained by uncounted care work that no individual liberation eliminates. It continues with destandardized work, because stable, protected employment dissolves into short contracts, flexible schedules and broken trajectories, and that flexibility, sold as freedom under new names, transfers market risk from the firm to the person and leaves insurance, pension and rest without an owner. It reaches science beyond truth, because the science that was supposed to close disputes also produces uncertainty and side effects, and its authority wears out as it is applied, without that licensing easy relativism: there are facts that resist, like a warming climate and a contagious virus, and at the same time interests that fund, thresholds that are negotiated and models that ignore what they do not measure. It continues with the opening of the political, because courts, media, movements, firms and laboratories decide on risks that the state sometimes merely registers, and governing danger no longer fits inside a single institution, even though the platform orders which cause gets seen and the machine can manufacture a crowd. And it reaches organized irresponsibility, because the firm complied with the rule, the state authorized, the expert measured a different threshold and the insurer excluded the clause, so that everyone participated and the harm is left without a collectable author, organized with the paperwork in order. The last three chapters enter the present: unequal exposure, risk with platform and machine, and what remains. Each chapter opens where the previous one closed, because no danger travels alone: it travels with whoever produces it, whoever measures it, whoever insures it and whoever receives it. The ambition is simple: that whoever produces, authorizes, measures, insures, governs or simply inhabits the exposed territory distinguish who manufactures the danger, who charges for manufacturing it, who pays for the harm and which rule would have to change for answering to stop being impossible. That distinction is no longer theoretical. Fossil carbon dioxide emissions were projected at a record 38.1 billion tonnes in 2025, 1.1 percent more than the year before, according to Global Carbon Budget in November 2025, a projection from partial data and not a closed measurement, and even so it marks that the machine heating the climate keeps accelerating while its threshold is debated. On the other side of the distribution, 887 million people in multidimensional poverty, almost eight in ten, are exposed to climate hazards and 651 million are exposed to two or more, according to UNDP and OPHI in October 2025, an exposure measured by region and not harm counted person by person, which is enough to show that global danger is announced as equal for everyone and falls unequally. The inequality is also collected in recovery: economic losses from natural catastrophes came to about 220 billion dollars in 2025 and only some 107 billion were insured, according to Swiss Re Institute in its 2025 balance, with between 80 and 90 percent of losses uninsured in emerging economies, so that the insurer prices where it suits it and withdraws where the harm is most certain. And risk is no longer produced by heavy industry alone: at least 700 million people use the leading artificial intelligence systems every week, according to the International AI Safety Report in its 2026 edition, which records rising deepfakes for fraud and scams, non-consensual intimate images and criminal use in cyberattacks, while the platform orders panic and visibility and decides who gets marked as dangerous. Industry producing danger and profit, a state authorizing and regulating, science measuring and ignoring, an insurer charging or withdrawing, a territory receiving the exposure, a platform ordering the alarm and a machine generating fraud, attack and decision form a single grammar today, and in that grammar harm has producers, measurers and beneficiaries, even when the file leaves it without an author. The last question is the one the whole argument prepares: if emissions set a record, if 887 million poor people live exposed to the climate, if close to half of catastrophe loss goes uninsured and the machine already manufactures fraud at scale, who produces the risk, who charges for producing it, who pays for the harm and who can compel an answer when everyone complied with the rule. It does not answer it with a slogan: it leaves it posed with twelve chapters of evidence, asking after the producer behind each danger and after the rule that turns harm into nobody.",
+      "score": 4,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "employment",
+        "wages"
+      ]
+    },
+    {
+      "title": "Feminism Under the Post-Labor Horizon: Valuation Meta-Power and Co-Creation",
+      "url": "https://zenodo.org/records/25139201",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Wanhong HUANG",
+      "abstract": "Across global political economy, feminist philosophy, and psychoanalytic social theory, artificial intelligence and advanced automation unsettle the industrial capitalist settlement that organized masculine authority, subsistence access, and social recognition around direct abstract wage labor while relegating social reproduction, bodily maintenance, and affective holding to an unpaid background. Yet uneven global labor development precludes any uniform technological leap into leisure, and automation never abolishes labor generically. Grounded in Marxist political economy, feminist social-reproduction theory, Generative-Relational Theory across the ontological, relational, and manifestational registers, and Lacanian and object-relations psychoanalysis, this monograph disaggregates distinct labor types across uneven global strata: isolating the routine abstract industrial, clerical, and symbolic wage labor that contracts under algorithmic fixed capital from the unpaid care, migrant domestic reproduction, transnational ghost work, mineral extraction, and platform-subsumed affective performance that intensify and converge into a new principal contradiction. The treatise establishes four interlocking theoretical and formal results. First, it traces a three-stage symmetry-breaking phase transition through which unquantified pre-symbolic aesthetic and affective preferences harden under algorithmic totalization into a new post-labor symbolic order, replacing wage ladders with charisma, cuteness, and affective caste hierarchies. Second, applying the Existence Paradox to cutified companion systems, robotic eldercare, and synthetic aesthetic avatars, it isolates the feminine-position engulfing Big Other, a structural relational regime governing without explicit prohibition by dissolving refusal boundaries and living two-way coupling into frictionless absorption. Third, linking post-labor status competition to predatory bullying as non-consensual forced-casting filmmaking, it advances water-like generative symbolic emptiness and multilateral co-created near-meta generativity alongside four concrete post-labor capabilities: non-sovereign self-legislation, near-meta cultivation, boundary literacy, and equitably shared maintenance paired with generative traversal learning. Fourth, it constructs an institutional architecture governing valuation meta-power, freedom from continuous demonstrable contribution, purpose-limited value conversion nomoi, warranted partial orders, multilateral epistemic justice of vacancy recognition, and four binding pillars of post-labor feminist ethics. Every conceptual thesis pairs with idealized dynamical, topological, and order-theoretic benchmark theorems proved in self-contained form, operationalized through institutional design matrices, eight explicit falsification conditions, and standing neutrality guardrails protecting third parties against exploitative misappropriation. The result is an integrated philosophical and institutional roadmap for non-sovereign coexistence and co-creation under the post-labor horizon.",
+      "score": 4,
+      "matched_terms": [
+        "artificial intelligence",
+        "wage"
+      ]
+    },
+    {
+      "title": "The Wretched of the Earth",
+      "url": "https://doi.org/10.5281/zenodo.25167170",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Juan Diego Vicente Gabancho",
+      "abstract": "This book follows colonialism in a single argument: a domination holds by distributing land, violence, language, debt and recognition, and liberation requires changing the distribution, not only the flag. It begins with colonial violence, because the colony is a world cut in two —the settler's city and the colonized city— held by the force that founded and maintains it: police, army, dispossession, imposed language, organized contempt, without breaking it founding a just order by itself. It continues with violence in an international context, decolonization contained by a world order that negotiates, distributes support and sometimes grants independence as a way of going on ruling, today between debt, trade, sanctions, bases, contained migration and platform. It reaches spontaneity, the masses who rise before anyone organizes them, force and limit: without direction it disperses or turns against the neighbor, with no single subject —cities, informality, diaspora, networks, peoples who do not always recognize themselves in the nation that summons them—. It crosses to the misadventures of national consciousness, the elite that inherits the state, becomes the intermediary of outside capital, distributes offices and contracts among its own and calls its clientele the nation, because changing the elite without changing the structure of intermediation reproduces the colony with its own accent. It passes to national culture, the living work of naming the world in one's own language and creating the forms liberation needs, without museum or folklore for the visitor and without a closed essence: a liberation that goes on thinking, teaching and creating in the dominator's categories remains half done, also in school, archive, screen and model. And it reaches colonial war and the mental wound, the symptoms carried by the tortured, the torturers, children and refugees, which independence does not cure by decree, because domination is inscribed in the body and in memory and liberation includes repairing that with care, truth and justice. It continues with land and extractivism, independence measured by who owns the land, who concessions it and who keeps what comes out of it, today by contract and international price. It follows with debt and dependence, the credit that charges higher rates to the formerly colonized and conditions their politics without governing their territory, without all debt being colonial or every creditor an empire. It reaches the inherited state, borders, army, police, bureaucracy and administrative language received from the previous order, which reproduces its distribution if not transformed and can also serve school, health and rights. And it closes the journey with reparation and restitution, the account presented as apology, return, compensation and debt cancellation, without voting transferring resources or apologizing returning land. The last two chapters enter the present: colonialism, platform and AI, and what remains. Each chapter opens where the previous one closed: no domination is understood apart from its distribution. The ambition is simple: that whoever reads, governs, lends, concessions or consults a machine distinguishes who distributes the land, sets the rate, signs the concession, names the culture and can correct the arrangement when whoever was not in the distribution answers something else. Colonial command today rarely needs a governor: it administers a territory, collects interest, signs a concession, hosts a server and pays for labeling, and each operation distributes —who governs, what violence sustains it, how those who rise organize, whose intermediary the elite is, in what language creation happens, what reparation the wound received, who collects the rent, the debt's currency and rate, what the state inherited, what reparation transferred, where models and data live, what hands labeled and at what wage—. Formal territory did not disappear: there remain 17 non-self-governing territories on the United Nations list, with fewer than 2 million people, against the 750 million who lived under colonial rule in 1945, according to the United Nations, list updated 2024-05-09. Where there is no governor, debt collects: the public debt of developing countries reached 31 trillion dollars in 2024 and they paid 921 billion in net interest that year, with 61 countries devoting at least 10% of their public revenue to interest and 3.4 billion people in countries that spend more on interest than on health or education, according to UN Trade and Development on 2025-06-26, at rates two to four times the American ones since 2020. Reparation is voted before it is transferred: on 2026-03-25 the General Assembly approved by 123 votes to 3, with 52 abstentions, recognizing the trafficking of enslaved Africans as the gravest crime against humanity and calling for reparations and restitution of cultural goods, in a non-binding resolution that by itself moves no land, goods or money. The platform concentrates capacity and cheapens its cleaning: in 2024 institutions in the United States produced 40 notable artificial intelligence models, those in China 15 and those in Europe 3, according to Stanford's AI Index 2025; and that cleaning is subcontracted cheaply, with Kenyan labelers earning between 1.32 and 2 dollars per hour while the contract paid 12.50 dollars per hour to the intermediary, according to TIME on 2023-01-18. In Peru it is visible in mine, conflict, connection and language: mining exports reached 47,701 million dollars in 2024, 63% of total sales to the world, according to the National Society of Mining, Petroleum and Energy in February 2025; with 196 social conflicts registered in December 2024, 101 socio-environmental (Ombudsman's Office); households with internet reached 58.3%, with 21.7% in rural areas against 78.7% in Lima, according to INEI, ENAHO III-2024, and Quechua, mother tongue of 13.9% in 2017 (INEI). It is a single chain —administering, lending, concessioning, voting, modeling, labeling, exporting—: at each link someone decides, someone collects and someone affected can answer and demand correction. The last question is the one the whole argument prepares: if today 17 territories remain without full self-government, developing countries pay 921 billion in interest, reparation is voted but not collected, notable models count 40 against 3 and Peru exports 63% in mining amid 196 conflicts, who distributes the land, who sets the rate, who signs the concession, who names the culture and who corrects the administrator, the creditor, the mining company, the platform or the model when the territory, the community or the country that was not in the distribution answers something else. It does not answer with a slogan: it leaves it posed with twelve chapters of evidence, asking about the distribution behind each flag and the voice that can dispute it.",
+      "score": 4,
+      "matched_terms": [
+        "ai",
+        "artificial intelligence",
+        "wage"
+      ]
+    },
+    {
+      "title": "Understanding Masculinities",
+      "url": "https://doi.org/10.5281/zenodo.25155213",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Juan Diego Vicente Gabancho",
+      "abstract": "This book follows masculinities in a single argument: there is no single man and no seamless power, there are men made in concrete relations where class, race, sexuality, age and nation intersect, and every institution shows what man it is making, with what reward, against whom and at whose cost. It begins by understanding masculinities in the plural, because asking after the mechanism dissolves essence without dissolving the unequal distribution of power, money, time and safety; it continues with the state, fathers and breadwinning, the policy that defines the respectable father and classifies men as it does so, without turning providing into the sole proof of worth; and it reaches family and school, the first arena and the one that sorts, where the boy positions himself against care marked as feminine and the peer hierarchy crowns the normal boy and subordinates the one who does not fit. It crosses to men at work and without work, the organization that makes the competent worker and the gendered injury left by the lost job, measured in more than income; to power, identity and discourse, the position taken up in talk within relations of domination, today distributed and monetized by whoever orders the screen; to drinking, fighting and sport, the body tested before peers as a status machine, without reading violence as nature or merit as pure; and to prison, storytelling and the media body, narrating oneself to recover agency and being watched as a symbol of power and danger at once. It passes to health, sexuality and care, risk and not asking for help as the mechanism that obstructs safer sex, the consultation and help sought in time; to racialized masculinities, race and manhood made together under a gaze that is also algorithm and market; to whether masculinity is dead, the concept tied to practice and power or turned into an alibi; and it closes in the present: masculinities, platform and AI, and what remains. Each chapter opens where the previous one closed, because no man is understood apart from the institution that rewarded him and the person who paid for that reward. The ambition of this book is simple: that whoever reads, teaches, legislates, invests or programs can distinguish which claim about men deserves to be believed, with what institution, what distribution, what body and what screen it stands, and who has the right to correct it when the woman, the child, the subordinated peer or the body itself answers otherwise. Today's arena and intimacy include the recommender alongside the pub, the stadium and television, and the machine that listens without a body alongside the partner, and there the plural tied to its institution, the father between care and breadwinning, the school that subordinates, work that pays a status, discourse and who distributes it, the body tested before peers, help sought in time and the racial gaze that orders are all put to the test. Almost 1 in 3 women, some 840 million, suffered intimate partner or sexual violence over their lifetime, and 316 million, 11% of those aged 15 and over, suffered physical or sexual partner violence in the previous 12 months, according to WHO and UN partners in estimates published on 19-11-2025. Men are 81% of homicide victims and 90% of suspects in formal contact with the police, according to UNODC in its 2023 study with 2021 data, and they die by suicide at 12.3 per 100,000 against 5.6 in women in 2021, more than double, according to WHO in its 2025 report. In the Dublin City University experiment of April 2024, the ten experimental boys' accounts on TikTok and YouTube Shorts received masculinist and antifeminist content within the first 23 minutes whether or not they sought it, and in the final round toxic content was 76% of what was recommended on TikTok and 78% on YouTube Shorts. In Peru, 49.1% of women aged 15 to 49 suffered psychological, physical or sexual violence from a husband or partner at some point and 31.0% in the previous 12 months, according to INEI, ENDES 2025; in 2025, 126 feminicide victims were recorded, 84 of them at the hands of a partner or former partner, and 270 attempts, according to INEI with CEIC in November 2026; women devote 4 hours 48 minutes a day to unpaid work against 1 hour 35 for men, according to INEI, ENUT 2024; and households with internet reached 58.3%, with 21.7% in rural areas against 78.7% in Lima, according to INEI, ENAHO III-2024. Each figure enters with its source and its date, and each mechanism is judged in the institution that rewards it and in the person who pays that reward. The last question is the one the whole argument prepares: if today 840 million women suffered partner or sexual violence, men are at once 81% of those killed by homicide and 90% of suspects, in Peru she devotes more than three times his time to unpaid work and almost one in two suffered violence from her partner, and the platform serves male supremacism to the boy within 23 minutes, who makes the man, who pays for his status, who receives his violence, who does his care, with what institution and what screen, and who corrects him when the woman, the child, the subordinated peer or his own body answers otherwise. This book does not answer it with a slogan. It leaves it posed with the evidence of twelve chapters: in continuing to ask after the institution behind each man and after the voice of whoever can correct him.",
+      "score": 3,
+      "matched_terms": [
+        "ai",
+        "job",
+        "worker"
+      ]
+    },
+    {
+      "title": "Legality and Legitimacy: Taking Stock of the Dynamics of EU Competences",
+      "url": "https://doi.org/10.1017/s1574019626101278",
+      "source": "openalex-employment",
+      "published": "2026-12-14",
+      "authors": "Orlando Scarcello",
+      "abstract": "If you ask laypeople whether the European Union (EU) should be able to set out rules on national citizenship, the legitimacy of constitutional courts, minimum wages, political advertising, or media freedom, you are likely to be met with a distracted shrug of the shoulders. As the second most likely reaction, one might safely bet on puzzlement and disbelief. Yet, through a creative interpretation of both the available legal bases and the limits that EU law places on national law, the Union has come to set standards in all of these areas. 1 EU law has slowly but steadily become more involved in the regulation of extremely sensitive fields, from new areas like AI or data protection to century-old subjects like criminal law and judicial independence.",
+      "score": 2,
+      "matched_terms": [
+        "ai",
+        "wages"
+      ]
+    },
+    {
+      "title": "Dividends of Citizen-Shareholders as Owners: The Capitalist Libertarian Alternative to Universal Basic Income",
+      "url": "https://philarchive.org/rec/HERDOC-2",
+      "source": "openalex-employment",
+      "published": "2026-12-13",
+      "authors": "Libertarian Hermit",
+      "abstract": "The rapid progress in robotics and artificial intelligence over recent years has demonstrated that the future trend will be the inevitable replacement of human labor by automated machines. Given these circumstances created by technological innovation in the production sector, the most significant social problem to emerge is what is known as “technological unemployment.” As a potential solution, the idea of implementing a universal basic income has gained traction in public discourse. However, this would entail an expansion of state power, thereby placing an excessive burden on the tax system by further increasing the already high taxes that weigh upon the private sector. Consequently, universal basic income is inherently unfeasible, since it would result in the destruction of society’s productive capacity—in other words, it would accelerate the process of “decivilization” driven by the state. Therefore, from the perspective of capitalist libertarian theory, the proposed solution is the privatization of the state as a private corporation in which citizens would be shareholders as owners, thereby guaranteeing a permanent income in the form of dividends. This would not only allow for the reduction of government spending and taxation, but would also facilitate the automation of the libertarian administrative government, a measure that could not be achieved within the state.",
+      "score": 2,
+      "matched_terms": [
+        "artificial intelligence",
+        "unemployment"
+      ]
+    }
+  ]
+}
